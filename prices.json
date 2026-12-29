@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "source": "tcgcsv.com (TCGplayer Market Price)",
-  "sourceUpdated": "2026-12-28T20:05:28+0000",
+  "sourceUpdated": "2026-12-29T20:06:10+0000",
   "currency": "USD",
-  "count": 1715,
+  "count": 1714,
   "prices": {
     "OGN-001": {
       "normal": 0.05,
@@ -18,11 +18,11 @@
       "foil": 0.12
     },
     "OGN-004": {
-      "normal": 0.11,
+      "normal": 0.13,
       "foil": 0.3
     },
     "OGN-005": {
-      "normal": 0.05,
+      "normal": 0.06,
       "foil": 0.16
     },
     "OGN-006": {
@@ -30,19 +30,19 @@
       "foil": 0.23
     },
     "OGN-007": {
-      "normal": 0.11,
+      "normal": 0.1,
       "foil": null
     },
     "OGN-007a": {
       "normal": null,
-      "foil": 1.14
+      "foil": 1.15
     },
     "OGN-008": {
-      "normal": 0.06,
+      "normal": 0.05,
       "foil": 0.21
     },
     "OGN-009": {
-      "normal": 0.09,
+      "normal": 0.11,
       "foil": 0.56
     },
     "OGN-010": {
@@ -51,18 +51,18 @@
     },
     "OGN-011": {
       "normal": 0.07,
-      "foil": 0.18
+      "foil": 0.19
     },
     "OGN-012": {
-      "normal": 0.39,
-      "foil": 3.36
+      "normal": 0.38,
+      "foil": 3.3
     },
     "OGN-013": {
-      "normal": 0.08,
+      "normal": 0.1,
       "foil": 0.25
     },
     "OGN-014": {
-      "normal": 0.1,
+      "normal": 0.09,
       "foil": 0.37
     },
     "OGN-015": {
@@ -94,8 +94,8 @@
       "foil": 0.29
     },
     "OGN-022": {
-      "normal": 0.25,
-      "foil": 1.51
+      "normal": 0.24,
+      "foil": 1.54
     },
     "OGN-023": {
       "normal": 0.09,
@@ -103,15 +103,15 @@
     },
     "OGN-024": {
       "normal": 0.16,
-      "foil": 0.46
+      "foil": 0.49
     },
     "OGN-025": {
       "normal": null,
-      "foil": 0.19
+      "foil": 0.18
     },
     "OGN-026": {
       "normal": null,
-      "foil": 0.24
+      "foil": 0.25
     },
     "OGN-027": {
       "normal": null,
@@ -119,27 +119,27 @@
     },
     "OGN-027a": {
       "normal": null,
-      "foil": 1.66
+      "foil": 1.67
     },
     "OGN-028": {
       "normal": null,
-      "foil": 0.17
+      "foil": 0.2
     },
     "OGN-029": {
       "normal": null,
-      "foil": 15.52
+      "foil": 14.79
     },
     "OGN-030": {
       "normal": null,
-      "foil": 0.15
+      "foil": 0.16
     },
     "OGN-030a": {
       "normal": null,
-      "foil": 1.4
+      "foil": 1.39
     },
     "OGN-031": {
       "normal": null,
-      "foil": 0.17
+      "foil": 0.16
     },
     "OGN-032": {
       "normal": null,
@@ -147,15 +147,15 @@
     },
     "OGN-033": {
       "normal": null,
-      "foil": 0.15
+      "foil": 0.16
     },
     "OGN-034": {
       "normal": null,
-      "foil": 0.27
+      "foil": 0.24
     },
     "OGN-035": {
       "normal": null,
-      "foil": 0.35
+      "foil": 0.36
     },
     "OGN-036": {
       "normal": null,
@@ -163,54 +163,54 @@
     },
     "OGN-037": {
       "normal": null,
-      "foil": 5.48
+      "foil": 4.9
     },
     "OGN-038": {
       "normal": null,
-      "foil": 6.65
+      "foil": 5.91
     },
     "OGN-039": {
       "normal": null,
-      "foil": 47.67
+      "foil": 47.27
     },
     "OGN-039a": {
       "normal": null,
-      "foil": 49.01
+      "foil": 49.05
     },
     "OGN-040": {
       "normal": null,
-      "foil": 8.7
+      "foil": 8.67
     },
     "OGN-041": {
       "normal": null,
-      "foil": 0.61
+      "foil": 0.57
     },
     "OGN-041a": {
       "normal": null,
-      "foil": 1.53
+      "foil": 1.51
     },
     "OGN-042": {
-      "normal": 0.13,
+      "normal": 0.12,
       "foil": null
     },
     "OGN-042a": {
       "normal": null,
-      "foil": 3.17
+      "foil": 3.18
     },
     "OGN-043": {
-      "normal": 0.25,
-      "foil": 2.49
+      "normal": 0.28,
+      "foil": 2.46
     },
     "OGN-044": {
       "normal": 0.09,
       "foil": 0.19
     },
     "OGN-045": {
-      "normal": 0.94,
-      "foil": 4.5
+      "normal": 1.02,
+      "foil": 4.44
     },
     "OGN-046": {
-      "normal": 0.13,
+      "normal": 0.15,
       "foil": 0.33
     },
     "OGN-047": {
@@ -251,26 +251,26 @@
     },
     "OGN-056": {
       "normal": 0.17,
-      "foil": 0.99
+      "foil": 1.16
     },
     "OGN-057": {
-      "normal": 0.2,
+      "normal": 0.19,
       "foil": 0.56
     },
     "OGN-058": {
-      "normal": 0.66,
-      "foil": 1.33
+      "normal": 0.67,
+      "foil": 1.44
     },
     "OGN-059": {
       "normal": 0.1,
       "foil": 0.17
     },
     "OGN-060": {
-      "normal": 0.58,
-      "foil": 2.65
+      "normal": 0.62,
+      "foil": 2.61
     },
     "OGN-061": {
-      "normal": 0.13,
+      "normal": 0.14,
       "foil": 0.32
     },
     "OGN-062": {
@@ -279,10 +279,10 @@
     },
     "OGN-063": {
       "normal": 0.14,
-      "foil": 0.32
+      "foil": 0.31
     },
     "OGN-064": {
-      "normal": 0.18,
+      "normal": 0.17,
       "foil": 0.49
     },
     "OGN-065": {
@@ -291,23 +291,23 @@
     },
     "OGN-066": {
       "normal": null,
-      "foil": 0.23
+      "foil": 0.25
     },
     "OGN-066a": {
       "normal": null,
-      "foil": 2.9
+      "foil": 2.91
     },
     "OGN-067": {
       "normal": null,
-      "foil": 1.22
+      "foil": 1.35
     },
     "OGN-068": {
       "normal": null,
-      "foil": 0.28
+      "foil": 0.26
     },
     "OGN-069": {
       "normal": null,
-      "foil": 0.17
+      "foil": 0.15
     },
     "OGN-070": {
       "normal": null,
@@ -315,7 +315,7 @@
     },
     "OGN-071": {
       "normal": null,
-      "foil": 0.28
+      "foil": 0.27
     },
     "OGN-072": {
       "normal": null,
@@ -323,79 +323,79 @@
     },
     "OGN-073": {
       "normal": null,
-      "foil": 0.46
+      "foil": 0.42
     },
     "OGN-074": {
       "normal": null,
-      "foil": 0.23
+      "foil": 0.22
     },
     "OGN-075": {
       "normal": null,
-      "foil": 0.33
+      "foil": 0.32
     },
     "OGN-076": {
       "normal": null,
-      "foil": 0.19
+      "foil": 0.2
     },
     "OGN-076a": {
       "normal": null,
-      "foil": 0.64
+      "foil": 0.69
     },
     "OGN-077": {
       "normal": null,
-      "foil": 0.5
+      "foil": 0.47
     },
     "OGN-078": {
       "normal": null,
-      "foil": 0.34
+      "foil": 0.33
     },
     "OGN-078a": {
       "normal": null,
-      "foil": 1.58
+      "foil": 1.53
     },
     "OGN-079": {
       "normal": null,
-      "foil": 0.8
+      "foil": 0.74
     },
     "OGN-079a": {
       "normal": null,
-      "foil": 3.93
+      "foil": 3.19
     },
     "OGN-080": {
       "normal": null,
-      "foil": 0.79
+      "foil": 0.88
     },
     "OGN-081": {
       "normal": null,
-      "foil": 10.1
+      "foil": 9.54
     },
     "OGN-082": {
       "normal": null,
-      "foil": 2.65
+      "foil": 2.64
     },
     "OGN-083": {
       "normal": 0.14,
       "foil": 0.27
     },
     "OGN-084": {
-      "normal": 0.07,
+      "normal": 0.08,
       "foil": 0.19
     },
     "OGN-085": {
-      "normal": 0.08,
-      "foil": 0.3
+      "normal": 0.07,
+      "foil": 0.31
     },
     "OGN-086": {
       "normal": 0.03,
-      "foil": 0.14
+      "foil": 0.13
     },
     "OGN-087": {
-      "normal": 0.12,
+      "normal": 0.11,
       "foil": 0.37
     },
     "OGN-088": {
       "normal": 0.06,
-      "foil": 0.18
+      "foil": 0.17
     },
     "OGN-089": {
       "normal": 0.12,
@@ -403,50 +403,50 @@
     },
     "OGN-089a": {
       "normal": null,
-      "foil": 2.83
+      "foil": 2.68
     },
     "OGN-090": {
       "normal": 0.08,
       "foil": 0.23
     },
     "OGN-091": {
-      "normal": 0.1,
+      "normal": 0.11,
       "foil": 0.32
     },
     "OGN-092": {
       "normal": 0.09,
-      "foil": 0.17
+      "foil": 0.16
     },
     "OGN-093": {
-      "normal": 0.13,
-      "foil": 0.59
+      "normal": 0.14,
+      "foil": 0.6
     },
     "OGN-094": {
       "normal": 0.11,
       "foil": 0.28
     },
     "OGN-095": {
-      "normal": 0.23,
-      "foil": 0.82
+      "normal": 0.22,
+      "foil": 0.79
     },
     "OGN-096": {
       "normal": 0.11,
-      "foil": 0.93
+      "foil": 0.92
     },
     "OGN-097": {
       "normal": 0.14,
       "foil": 0.29
     },
     "OGN-098": {
-      "normal": 0.1,
-      "foil": 0.31
+      "normal": 0.11,
+      "foil": 0.3
     },
     "OGN-099": {
       "normal": 0.15,
       "foil": 1.1
     },
     "OGN-100": {
-      "normal": 0.08,
+      "normal": 0.09,
       "foil": 0.18
     },
     "OGN-101": {
@@ -458,24 +458,24 @@
       "foil": 0.26
     },
     "OGN-103": {
-      "normal": 0.22,
+      "normal": 0.21,
       "foil": 0.45
     },
     "OGN-104": {
       "normal": 0.42,
-      "foil": 2.3
+      "foil": 2.32
     },
     "OGN-105": {
-      "normal": 0.35,
-      "foil": 4.42
+      "normal": 0.37,
+      "foil": 4.39
     },
     "OGN-106": {
-      "normal": 0.19,
-      "foil": 0.29
+      "normal": 0.2,
+      "foil": 0.28
     },
     "OGN-107": {
       "normal": null,
-      "foil": 0.17
+      "foil": 0.16
     },
     "OGN-108": {
       "normal": null,
@@ -487,39 +487,39 @@
     },
     "OGN-110": {
       "normal": null,
-      "foil": 0.18
+      "foil": 0.19
     },
     "OGN-111": {
       "normal": null,
-      "foil": 0.25
+      "foil": 0.3
     },
     "OGN-112": {
       "normal": null,
-      "foil": 0.19
+      "foil": 0.23
     },
     "OGN-112a": {
       "normal": null,
-      "foil": 1.35
+      "foil": 1.38
     },
     "OGN-113": {
       "normal": null,
-      "foil": 0.24
+      "foil": 0.21
     },
     "OGN-114": {
       "normal": null,
-      "foil": 0.23
+      "foil": 0.21
     },
     "OGN-115": {
       "normal": null,
-      "foil": 0.26
+      "foil": 0.25
     },
     "OGN-116": {
       "normal": null,
-      "foil": 14.68
+      "foil": 14.7
     },
     "OGN-117": {
       "normal": null,
-      "foil": 0.18
+      "foil": 0.21
     },
     "OGN-118": {
       "normal": null,
@@ -527,30 +527,30 @@
     },
     "OGN-119": {
       "normal": null,
-      "foil": 1.33
+      "foil": 1.66
     },
     "OGN-120": {
       "normal": null,
-      "foil": 4.63
+      "foil": 4.53
     },
     "OGN-121": {
       "normal": null,
-      "foil": 1.2
+      "foil": 1.23
     },
     "OGN-121a": {
       "normal": null,
-      "foil": 2.77
+      "foil": 2.66
     },
     "OGN-122": {
       "normal": null,
-      "foil": 48.44
+      "foil": 46.39
     },
     "OGN-123": {
       "normal": null,
-      "foil": 24.59
+      "foil": 24.37
     },
     "OGN-124": {
-      "normal": 0.13,
+      "normal": 0.14,
       "foil": 0.24
     },
     "OGN-125": {
@@ -563,15 +563,15 @@
     },
     "OGN-126a": {
       "normal": null,
-      "foil": 1.06
+      "foil": 1.07
     },
     "OGN-127": {
-      "normal": 0.1,
+      "normal": 0.09,
       "foil": 0.18
     },
     "OGN-128": {
       "normal": 0.13,
-      "foil": 0.29
+      "foil": 0.3
     },
     "OGN-129": {
       "normal": 0.09,
@@ -582,19 +582,19 @@
       "foil": 0.14
     },
     "OGN-131": {
-      "normal": 0.09,
+      "normal": 0.07,
       "foil": 0.26
     },
     "OGN-132": {
       "normal": 0.19,
-      "foil": 1.17
+      "foil": 1.14
     },
     "OGN-133": {
-      "normal": 0.13,
-      "foil": 0.19
+      "normal": 0.14,
+      "foil": 0.21
     },
     "OGN-134": {
-      "normal": 0.13,
+      "normal": 0.12,
       "foil": 0.39
     },
     "OGN-135": {
@@ -602,7 +602,7 @@
       "foil": 0.18
     },
     "OGN-136": {
-      "normal": 0.12,
+      "normal": 0.13,
       "foil": 0.88
     },
     "OGN-137": {
@@ -610,7 +610,7 @@
       "foil": 0.13
     },
     "OGN-138": {
-      "normal": 0.21,
+      "normal": 0.24,
       "foil": 0.64
     },
     "OGN-139": {
@@ -618,40 +618,40 @@
       "foil": 0.27
     },
     "OGN-140": {
-      "normal": 0.21,
-      "foil": 0.9
+      "normal": 0.2,
+      "foil": 0.89
     },
     "OGN-141": {
-      "normal": 0.1,
+      "normal": 0.11,
       "foil": 0.39
     },
     "OGN-142": {
-      "normal": 0.12,
+      "normal": 0.11,
       "foil": 0.24
     },
     "OGN-143": {
-      "normal": 0.14,
+      "normal": 0.13,
       "foil": 0.23
     },
     "OGN-144": {
-      "normal": 0.14,
+      "normal": 0.13,
       "foil": 0.2
     },
     "OGN-145": {
-      "normal": 0.25,
-      "foil": 1.47
+      "normal": 0.3,
+      "foil": 1.5
     },
     "OGN-146": {
       "normal": 0.19,
       "foil": 0.3
     },
     "OGN-147": {
-      "normal": 0.1,
-      "foil": 0.25
+      "normal": 0.09,
+      "foil": 0.24
     },
     "OGN-148": {
       "normal": null,
-      "foil": 0.28
+      "foil": 0.29
     },
     "OGN-149": {
       "normal": null,
@@ -659,7 +659,7 @@
     },
     "OGN-150": {
       "normal": null,
-      "foil": 0.17
+      "foil": 0.16
     },
     "OGN-151": {
       "normal": null,
@@ -671,7 +671,7 @@
     },
     "OGN-152": {
       "normal": null,
-      "foil": 0.14
+      "foil": 0.12
     },
     "OGN-153": {
       "normal": null,
@@ -679,15 +679,15 @@
     },
     "OGN-154": {
       "normal": null,
-      "foil": 0.22
+      "foil": 0.21
     },
     "OGN-155": {
       "normal": null,
-      "foil": 0.41
+      "foil": 0.39
     },
     "OGN-156": {
       "normal": null,
-      "foil": 2.92
+      "foil": 3.1
     },
     "OGN-157": {
       "normal": null,
@@ -695,43 +695,43 @@
     },
     "OGN-158": {
       "normal": null,
-      "foil": 0.3
+      "foil": 0.22
     },
     "OGN-158a": {
       "normal": null,
-      "foil": 0.64
+      "foil": 0.72
     },
     "OGN-159": {
       "normal": null,
-      "foil": 0.24
+      "foil": 0.27
     },
     "OGN-160": {
       "normal": null,
-      "foil": 4.6
+      "foil": 4.34
     },
     "OGN-161": {
       "normal": null,
-      "foil": 1.3
+      "foil": 1.26
     },
     "OGN-162": {
       "normal": null,
-      "foil": 1.41
+      "foil": 1.46
     },
     "OGN-162a": {
       "normal": null,
-      "foil": 2.76
+      "foil": 2.7
     },
     "OGN-163": {
       "normal": null,
-      "foil": 3.29
+      "foil": 3.22
     },
     "OGN-164": {
       "normal": null,
-      "foil": 1.82
+      "foil": 1.66
     },
     "OGN-164a": {
       "normal": null,
-      "foil": 3.02
+      "foil": 2.92
     },
     "OGN-165": {
       "normal": 0.08,
@@ -743,7 +743,7 @@
     },
     "OGN-166a": {
       "normal": null,
-      "foil": 3.12
+      "foil": 3.09
     },
     "OGN-167": {
       "normal": 0.13,
@@ -751,27 +751,27 @@
     },
     "OGN-168": {
       "normal": 0.07,
-      "foil": 0.22
+      "foil": 0.21
     },
     "OGN-169": {
-      "normal": 0.17,
-      "foil": 0.71
+      "normal": 0.19,
+      "foil": 0.7
     },
     "OGN-170": {
       "normal": 0.11,
       "foil": 0.25
     },
     "OGN-171": {
-      "normal": 0.07,
-      "foil": 0.2
+      "normal": 0.08,
+      "foil": 0.18
     },
     "OGN-172": {
-      "normal": 0.2,
-      "foil": 1.13
+      "normal": 0.19,
+      "foil": 1.04
     },
     "OGN-173": {
-      "normal": 0.27,
-      "foil": 2.11
+      "normal": 0.29,
+      "foil": 2.14
     },
     "OGN-174": {
       "normal": 0.08,
@@ -787,7 +787,7 @@
     },
     "OGN-177": {
       "normal": 0.06,
-      "foil": 0.15
+      "foil": 0.16
     },
     "OGN-178": {
       "normal": 0.05,
@@ -799,27 +799,27 @@
     },
     "OGN-180": {
       "normal": 0.12,
-      "foil": 0.27
+      "foil": 0.29
     },
     "OGN-181": {
-      "normal": 0.42,
+      "normal": 0.4,
       "foil": 4.42
     },
     "OGN-182": {
-      "normal": 0.12,
+      "normal": 0.11,
       "foil": 0.32
     },
     "OGN-183": {
-      "normal": 0.23,
+      "normal": 0.24,
       "foil": 0.6
     },
     "OGN-184": {
-      "normal": 0.16,
-      "foil": 0.35
+      "normal": 0.15,
+      "foil": 0.33
     },
     "OGN-185": {
-      "normal": 0.19,
-      "foil": 1.23
+      "normal": 0.17,
+      "foil": 1.24
     },
     "OGN-186": {
       "normal": 0.34,
@@ -835,19 +835,19 @@
     },
     "OGN-189": {
       "normal": null,
-      "foil": 0.2
+      "foil": 0.22
     },
     "OGN-190": {
       "normal": null,
-      "foil": 0.21
+      "foil": 0.19
     },
     "OGN-191": {
-      "normal": 0.17,
-      "foil": 0.22
+      "normal": 0.16,
+      "foil": 0.24
     },
     "OGN-192": {
       "normal": null,
-      "foil": 0.33
+      "foil": 0.3
     },
     "OGN-193": {
       "normal": null,
@@ -855,23 +855,23 @@
     },
     "OGN-193a": {
       "normal": null,
-      "foil": 1.81
+      "foil": 1.76
     },
     "OGN-194": {
       "normal": null,
-      "foil": 0.24
+      "foil": 0.31
     },
     "OGN-195": {
       "normal": null,
-      "foil": 0.38
+      "foil": 0.34
     },
     "OGN-196": {
       "normal": null,
-      "foil": 1.25
+      "foil": 1.39
     },
     "OGN-197": {
       "normal": null,
-      "foil": 0.34
+      "foil": 0.37
     },
     "OGN-197a": {
       "normal": null,
@@ -879,11 +879,11 @@
     },
     "OGN-198": {
       "normal": null,
-      "foil": 1.13
+      "foil": 1.19
     },
     "OGN-199": {
       "normal": null,
-      "foil": 1.2
+      "foil": 1.08
     },
     "OGN-200": {
       "normal": null,
@@ -891,11 +891,11 @@
     },
     "OGN-201": {
       "normal": null,
-      "foil": 2.28
+      "foil": 2.27
     },
     "OGN-202": {
       "normal": null,
-      "foil": 0.95
+      "foil": 0.94
     },
     "OGN-202a": {
       "normal": null,
@@ -903,15 +903,15 @@
     },
     "OGN-203": {
       "normal": null,
-      "foil": 0.54
+      "foil": 0.55
     },
     "OGN-204": {
       "normal": null,
-      "foil": 11.47
+      "foil": 10.86
     },
     "OGN-205": {
       "normal": null,
-      "foil": 0.82
+      "foil": 0.87
     },
     "OGN-205a": {
       "normal": null,
@@ -922,8 +922,8 @@
       "foil": 0.13
     },
     "OGN-207": {
-      "normal": 0.13,
-      "foil": 0.38
+      "normal": 0.16,
+      "foil": 0.37
     },
     "OGN-208": {
       "normal": 0.09,
@@ -931,14 +931,14 @@
     },
     "OGN-209": {
       "normal": 0.23,
-      "foil": 0.9
+      "foil": 0.91
     },
     "OGN-210": {
       "normal": 0.08,
       "foil": 0.23
     },
     "OGN-211": {
-      "normal": 0.11,
+      "normal": 0.12,
       "foil": 0.27
     },
     "OGN-212": {
@@ -946,8 +946,8 @@
       "foil": 0.23
     },
     "OGN-213": {
-      "normal": 0.37,
-      "foil": 1.48
+      "normal": 0.35,
+      "foil": 1.43
     },
     "OGN-214": {
       "normal": 0.12,
@@ -955,15 +955,15 @@
     },
     "OGN-214a": {
       "normal": null,
-      "foil": 2.38
+      "foil": 2.35
     },
     "OGN-215": {
       "normal": 0.07,
       "foil": 0.11
     },
     "OGN-216": {
-      "normal": 0.16,
-      "foil": 0.78
+      "normal": 0.15,
+      "foil": 0.77
     },
     "OGN-217": {
       "normal": 0.06,
@@ -982,11 +982,11 @@
       "foil": 0.26
     },
     "OGN-221": {
-      "normal": 2.12,
-      "foil": 3.93
+      "normal": 1.5,
+      "foil": 3.94
     },
     "OGN-222": {
-      "normal": 0.1,
+      "normal": 0.11,
       "foil": 0.23
     },
     "OGN-223": {
@@ -994,8 +994,8 @@
       "foil": 0.21
     },
     "OGN-224": {
-      "normal": 1.96,
-      "foil": 4.29
+      "normal": 1.55,
+      "foil": 4.24
     },
     "OGN-225": {
       "normal": 0.15,
@@ -1003,35 +1003,35 @@
     },
     "OGN-226": {
       "normal": 0.18,
-      "foil": 1.48
+      "foil": 1.44
     },
     "OGN-227": {
-      "normal": 0.11,
+      "normal": 0.1,
       "foil": 0.24
     },
     "OGN-228": {
       "normal": 0.13,
-      "foil": 0.23
+      "foil": 0.24
     },
     "OGN-229": {
-      "normal": 0.15,
-      "foil": 0.36
+      "normal": 0.13,
+      "foil": 0.35
     },
     "OGN-230": {
       "normal": null,
-      "foil": 0.09
+      "foil": 0.1
     },
     "OGN-231": {
       "normal": null,
-      "foil": 0.24
+      "foil": 0.22
     },
     "OGN-232": {
       "normal": null,
-      "foil": 1.67
+      "foil": 1.69
     },
     "OGN-233": {
       "normal": null,
-      "foil": 0.2
+      "foil": 0.18
     },
     "OGN-234": {
       "normal": null,
@@ -1043,7 +1043,7 @@
     },
     "OGN-236": {
       "normal": null,
-      "foil": 0.96
+      "foil": 0.97
     },
     "OGN-237": {
       "normal": null,
@@ -1051,11 +1051,11 @@
     },
     "OGN-238": {
       "normal": null,
-      "foil": 0.26
+      "foil": 0.27
     },
     "OGN-238a": {
       "normal": null,
-      "foil": 0.99
+      "foil": 1.0
     },
     "OGN-239": {
       "normal": null,
@@ -1063,59 +1063,59 @@
     },
     "OGN-240": {
       "normal": null,
-      "foil": 0.28
+      "foil": 0.29
     },
     "OGN-240a": {
       "normal": null,
-      "foil": 0.7
+      "foil": 0.68
     },
     "OGN-241": {
       "normal": null,
-      "foil": 0.27
+      "foil": 0.25
     },
     "OGN-242": {
       "normal": null,
-      "foil": 3.92
+      "foil": 3.64
     },
     "OGN-243": {
       "normal": null,
-      "foil": 0.66
+      "foil": 0.63
     },
     "OGN-243a": {
       "normal": null,
-      "foil": 0.98
+      "foil": 0.97
     },
     "OGN-244": {
       "normal": null,
-      "foil": 0.96
+      "foil": 0.92
     },
     "OGN-245": {
       "normal": null,
-      "foil": 6.3
+      "foil": 6.11
     },
     "OGN-246": {
       "normal": null,
-      "foil": 1.61
+      "foil": 1.58
     },
     "OGN-246a": {
       "normal": null,
-      "foil": 1.59
+      "foil": 1.54
     },
     "OGN-247": {
       "normal": null,
-      "foil": 0.23
+      "foil": 0.25
     },
     "OGN-248": {
       "normal": null,
-      "foil": 3.41
+      "foil": 3.3
     },
     "OGN-249": {
       "normal": null,
-      "foil": 0.19
+      "foil": 0.18
     },
     "OGN-250": {
       "normal": null,
-      "foil": 1.19
+      "foil": 1.23
     },
     "OGN-251": {
       "normal": null,
@@ -1123,23 +1123,23 @@
     },
     "OGN-252": {
       "normal": null,
-      "foil": 1.49
+      "foil": 1.48
     },
     "OGN-253": {
       "normal": null,
-      "foil": 0.19
+      "foil": 0.16
     },
     "OGN-254": {
       "normal": null,
-      "foil": 0.62
+      "foil": 0.66
     },
     "OGN-255": {
       "normal": null,
-      "foil": 0.53
+      "foil": 0.57
     },
     "OGN-256": {
       "normal": null,
-      "foil": 3.94
+      "foil": 3.83
     },
     "OGN-257": {
       "normal": null,
@@ -1147,7 +1147,7 @@
     },
     "OGN-258": {
       "normal": null,
-      "foil": 0.87
+      "foil": 0.91
     },
     "OGN-259": {
       "normal": null,
@@ -1155,23 +1155,23 @@
     },
     "OGN-260": {
       "normal": null,
-      "foil": 0.96
+      "foil": 0.95
     },
     "OGN-261": {
       "normal": null,
-      "foil": 0.21
+      "foil": 0.2
     },
     "OGN-262": {
       "normal": null,
-      "foil": 2.66
+      "foil": 2.6
     },
     "OGN-263": {
       "normal": null,
-      "foil": 0.23
+      "foil": 0.24
     },
     "OGN-264": {
       "normal": null,
-      "foil": 1.89
+      "foil": 1.9
     },
     "OGN-265": {
       "normal": null,
@@ -1179,7 +1179,7 @@
     },
     "OGN-266": {
       "normal": null,
-      "foil": 0.73
+      "foil": 0.79
     },
     "OGN-267": {
       "normal": null,
@@ -1187,7 +1187,7 @@
     },
     "OGN-268": {
       "normal": null,
-      "foil": 1.34
+      "foil": 1.36
     },
     "OGN-269": {
       "normal": null,
@@ -1195,15 +1195,15 @@
     },
     "OGN-270": {
       "normal": null,
-      "foil": 15.69
+      "foil": 15.94
     },
     "OGN-275": {
       "normal": 0.09,
       "foil": 0.31
     },
     "OGN-276": {
-      "normal": 0.14,
-      "foil": 0.51
+      "normal": 0.13,
+      "foil": 0.48
     },
     "OGN-277": {
       "normal": 0.15,
@@ -1226,16 +1226,16 @@
       "foil": 0.3
     },
     "OGN-282": {
-      "normal": 0.14,
-      "foil": 0.55
+      "normal": 0.15,
+      "foil": 0.53
     },
     "OGN-283": {
       "normal": 0.11,
-      "foil": 0.21
+      "foil": 0.2
     },
     "OGN-284": {
       "normal": 0.09,
-      "foil": 0.35
+      "foil": 0.27
     },
     "OGN-285": {
       "normal": 0.11,
@@ -1243,10 +1243,10 @@
     },
     "OGN-286": {
       "normal": 0.15,
-      "foil": 0.31
+      "foil": 0.3
     },
     "OGN-287": {
-      "normal": 0.18,
+      "normal": 0.17,
       "foil": 1.45
     },
     "OGN-288": {
@@ -1254,7 +1254,7 @@
       "foil": 0.87
     },
     "OGN-289": {
-      "normal": 0.19,
+      "normal": 0.18,
       "foil": 1.85
     },
     "OGN-290": {
@@ -1270,32 +1270,32 @@
       "foil": 0.4
     },
     "OGN-293": {
-      "normal": 0.11,
+      "normal": 0.1,
       "foil": 0.28
     },
     "OGN-294": {
-      "normal": 0.26,
+      "normal": 0.24,
       "foil": 1.02
     },
     "OGN-295": {
       "normal": 0.15,
-      "foil": 1.24
+      "foil": 1.25
     },
     "OGN-296": {
-      "normal": 0.22,
-      "foil": 1.31
+      "normal": 0.23,
+      "foil": 1.27
     },
     "OGN-297": {
-      "normal": 0.22,
-      "foil": 0.82
+      "normal": 0.21,
+      "foil": 0.76
     },
     "OGN-298": {
-      "normal": 0.21,
-      "foil": 2.45
+      "normal": 0.19,
+      "foil": 2.49
     },
     "OGN-299": {
       "normal": null,
-      "foil": 191.29
+      "foil": 190.7
     },
     "OGN-299s": {
       "normal": null,
@@ -1303,15 +1303,15 @@
     },
     "OGN-300": {
       "normal": null,
-      "foil": 56.23
+      "foil": 55.77
     },
     "OGN-300s": {
       "normal": null,
-      "foil": 837.67
+      "foil": 834.06
     },
     "OGN-301": {
       "normal": null,
-      "foil": 70.21
+      "foil": 69.11
     },
     "OGN-301s": {
       "normal": null,
@@ -1319,7 +1319,7 @@
     },
     "OGN-302": {
       "normal": null,
-      "foil": 26.84
+      "foil": 26.48
     },
     "OGN-302s": {
       "normal": null,
@@ -1327,15 +1327,15 @@
     },
     "OGN-303": {
       "normal": null,
-      "foil": 203.04
+      "foil": 201.69
     },
     "OGN-303s": {
       "normal": null,
-      "foil": 4330.77
+      "foil": 4470.88
     },
     "OGN-304": {
       "normal": null,
-      "foil": 48.62
+      "foil": 48.21
     },
     "OGN-304s": {
       "normal": null,
@@ -1343,7 +1343,7 @@
     },
     "OGN-305": {
       "normal": null,
-      "foil": 40.19
+      "foil": 39.32
     },
     "OGN-305s": {
       "normal": null,
@@ -1351,15 +1351,15 @@
     },
     "OGN-306": {
       "normal": null,
-      "foil": 56.53
+      "foil": 55.26
     },
     "OGN-306s": {
       "normal": null,
-      "foil": 922.38
+      "foil": 919.5
     },
     "OGN-307": {
       "normal": null,
-      "foil": 70.13
+      "foil": 69.2
     },
     "OGN-307s": {
       "normal": null,
@@ -1367,7 +1367,7 @@
     },
     "OGN-308": {
       "normal": null,
-      "foil": 72.4
+      "foil": 71.88
     },
     "OGN-308s": {
       "normal": null,
@@ -1375,7 +1375,7 @@
     },
     "OGN-309": {
       "normal": null,
-      "foil": 82.24
+      "foil": 82.17
     },
     "OGN-309s": {
       "normal": null,
@@ -1383,7 +1383,7 @@
     },
     "OGN-310": {
       "normal": null,
-      "foil": 74.37
+      "foil": 74.09
     },
     "OGN-310s": {
       "normal": null,
@@ -1391,11 +1391,11 @@
     },
     "OGN-117a": {
       "normal": null,
-      "foil": 0.77
+      "foil": 0.76
     },
     "OGN-119a": {
       "normal": null,
-      "foil": 5.09
+      "foil": 4.82
     },
     "OGN-271": {
       "normal": 0.12,
@@ -1438,7 +1438,7 @@
       "foil": null
     },
     "OGS-001": {
-      "normal": 3.24,
+      "normal": 3.25,
       "foil": null
     },
     "OGS-002": {
@@ -1470,11 +1470,11 @@
       "foil": null
     },
     "OGS-009": {
-      "normal": 0.49,
+      "normal": 0.47,
       "foil": null
     },
     "OGS-010": {
-      "normal": 1.14,
+      "normal": 1.12,
       "foil": null
     },
     "OGS-011": {
@@ -1486,11 +1486,11 @@
       "foil": null
     },
     "OGS-013": {
-      "normal": 0.35,
+      "normal": 0.36,
       "foil": null
     },
     "OGS-014": {
-      "normal": 1.56,
+      "normal": 1.55,
       "foil": null
     },
     "OGS-015": {
@@ -1502,7 +1502,7 @@
       "foil": null
     },
     "OGS-017": {
-      "normal": 1.88,
+      "normal": 1.81,
       "foil": null
     },
     "OGS-018": {
@@ -1522,7 +1522,7 @@
       "foil": null
     },
     "OGS-022": {
-      "normal": 0.43,
+      "normal": 0.44,
       "foil": null
     },
     "OGS-023": {
@@ -1551,7 +1551,7 @@
     },
     "RAD-136": {
       "normal": null,
-      "foil": 1.3
+      "foil": 1.19
     },
     "RAD-127": {
       "normal": 0.06,
@@ -1559,39 +1559,39 @@
     },
     "RAD-063": {
       "normal": null,
-      "foil": 0.19
+      "foil": 0.2
     },
     "RAD-145": {
       "normal": null,
-      "foil": 0.1
+      "foil": 0.12
     },
     "RAD-151": {
       "normal": null,
-      "foil": 0.16
+      "foil": 0.12
     },
     "RAD-178": {
       "normal": null,
-      "foil": 36.0
+      "foil": 35.94
     },
     "RAD-179": {
       "normal": null,
-      "foil": 38.46
+      "foil": 38.28
     },
     "RAD-180": {
       "normal": null,
-      "foil": 39.43
+      "foil": 39.67
     },
     "RAD-181": {
       "normal": null,
-      "foil": 37.71
+      "foil": 37.61
     },
     "RAD-182": {
       "normal": null,
-      "foil": 33.61
+      "foil": 33.53
     },
     "RAD-183": {
       "normal": null,
-      "foil": 76.91
+      "foil": 76.23
     },
     "RAD-038": {
       "normal": null,
@@ -1599,7 +1599,7 @@
     },
     "RAD-001": {
       "normal": 0.05,
-      "foil": 0.17
+      "foil": 0.15
     },
     "RAD-002": {
       "normal": 0.05,
@@ -1607,27 +1607,27 @@
     },
     "RAD-003": {
       "normal": 0.1,
-      "foil": 0.33
+      "foil": 0.34
     },
     "RAD-150": {
       "normal": null,
-      "foil": 7.72
+      "foil": 7.4
     },
     "RAD-024": {
-      "normal": 0.07,
+      "normal": 0.08,
       "foil": 0.17
     },
     "RAD-R02": {
-      "normal": 0.1,
+      "normal": 0.11,
       "foil": null
     },
     "RAD-R02a": {
       "normal": null,
-      "foil": 2.29
+      "foil": 2.28
     },
     "RAD-140": {
       "normal": null,
-      "foil": 0.75
+      "foil": 0.73
     },
     "RAD-055": {
       "normal": 0.06,
@@ -1635,15 +1635,15 @@
     },
     "RAD-067": {
       "normal": null,
-      "foil": 6.83
+      "foil": 6.74
     },
     "RAD-033": {
       "normal": 0.07,
       "foil": 0.26
     },
     "RAD-116": {
-      "normal": 0.08,
-      "foil": 0.28
+      "normal": 0.06,
+      "foil": 0.26
     },
     "RAD-160": {
       "normal": 0.09,
@@ -1651,7 +1651,7 @@
     },
     "RAD-156": {
       "normal": null,
-      "foil": 1.55
+      "foil": 1.6
     },
     "RAD-093": {
       "normal": 0.05,
@@ -1663,7 +1663,7 @@
     },
     "RAD-161": {
       "normal": 0.07,
-      "foil": 0.23
+      "foil": 0.22
     },
     "RAD-139": {
       "normal": null,
@@ -1671,14 +1671,14 @@
     },
     "RAD-061": {
       "normal": null,
-      "foil": 0.13
+      "foil": 0.12
     },
     "RAD-061a": {
       "normal": null,
       "foil": 0.65
     },
     "RAD-081": {
-      "normal": 0.07,
+      "normal": 0.08,
       "foil": 0.26
     },
     "RAD-090": {
@@ -1687,23 +1687,23 @@
     },
     "RAD-090a": {
       "normal": null,
-      "foil": 2.75
+      "foil": 2.85
     },
     "RAD-132": {
       "normal": null,
-      "foil": 0.14
+      "foil": 0.13
     },
     "RAD-142": {
       "normal": null,
-      "foil": 0.91
+      "foil": 0.99
     },
     "RAD-070": {
-      "normal": 0.06,
+      "normal": 0.07,
       "foil": 0.25
     },
     "RAD-034": {
-      "normal": 0.15,
-      "foil": 0.36
+      "normal": 0.12,
+      "foil": 0.37
     },
     "RAD-056": {
       "normal": 0.05,
@@ -1715,15 +1715,15 @@
     },
     "RAD-155": {
       "normal": null,
-      "foil": 0.1
+      "foil": 0.09
     },
     "RAD-176": {
       "normal": null,
-      "foil": 35.52
+      "foil": 34.29
     },
     "RAD-086": {
       "normal": null,
-      "foil": 0.2
+      "foil": 0.21
     },
     "RAD-086a": {
       "normal": null,
@@ -1731,11 +1731,11 @@
     },
     "RAD-045": {
       "normal": null,
-      "foil": 0.28
+      "foil": 0.37
     },
     "RAD-045a": {
       "normal": null,
-      "foil": 0.91
+      "foil": 0.94
     },
     "RAD-147": {
       "normal": null,
@@ -1743,23 +1743,23 @@
     },
     "RAD-172": {
       "normal": null,
-      "foil": 34.89
+      "foil": 34.35
     },
     "RAD-SP4": {
       "normal": null,
-      "foil": 9.97
+      "foil": 9.5
     },
     "RAD-013": {
-      "normal": 0.09,
+      "normal": 0.1,
       "foil": 0.37
     },
     "RAD-R03": {
-      "normal": 0.07,
+      "normal": 0.08,
       "foil": 1.32
     },
     "RAD-R03a": {
       "normal": null,
-      "foil": 2.38
+      "foil": 2.16
     },
     "RAD-095": {
       "normal": 0.06,
@@ -1767,42 +1767,42 @@
     },
     "RAD-137": {
       "normal": null,
-      "foil": 16.99
+      "foil": 18.36
     },
     "RAD-137a": {
       "normal": null,
-      "foil": 22.83
+      "foil": 22.74
     },
     "RAD-126": {
-      "normal": 0.08,
+      "normal": 0.07,
       "foil": 0.29
     },
     "RAD-167": {
       "normal": null,
-      "foil": 5.07
+      "foil": 5.54
     },
     "RAD-148": {
       "normal": null,
-      "foil": 1.08
+      "foil": 1.06
     },
     "RAD-171": {
       "normal": null,
-      "foil": 59.37
+      "foil": 58.73
     },
     "RAD-068": {
       "normal": null,
-      "foil": 0.49
+      "foil": 0.54
     },
     "RAD-068a": {
       "normal": null,
-      "foil": 2.96
+      "foil": 2.89
     },
     "RAD-164": {
       "normal": 0.11,
       "foil": 0.4
     },
     "RAD-073": {
-      "normal": 0.05,
+      "normal": 0.07,
       "foil": 0.23
     },
     "RAD-082": {
@@ -1815,11 +1815,11 @@
     },
     "RAD-105": {
       "normal": 0.14,
-      "foil": 1.16
+      "foil": 1.21
     },
     "RAD-046": {
       "normal": null,
-      "foil": 0.78
+      "foil": 0.84
     },
     "RAD-166": {
       "normal": 0.1,
@@ -1835,23 +1835,23 @@
     },
     "RAD-138": {
       "normal": null,
-      "foil": 0.29
+      "foil": 0.28
     },
     "RAD-138a": {
       "normal": null,
-      "foil": 1.66
+      "foil": 1.63
     },
     "RAD-SP5": {
       "normal": null,
-      "foil": 7.75
+      "foil": 7.82
     },
     "RAD-174": {
       "normal": null,
-      "foil": 76.9
+      "foil": 77.05
     },
     "RAD-083": {
       "normal": 0.14,
-      "foil": 0.34
+      "foil": 0.33
     },
     "RAD-059": {
       "normal": 0.08,
@@ -1859,43 +1859,43 @@
     },
     "RAD-106": {
       "normal": 0.21,
-      "foil": 1.84
+      "foil": 1.79
     },
     "RAD-115": {
       "normal": null,
-      "foil": 0.54
+      "foil": 0.51
     },
     "RAD-069": {
       "normal": null,
-      "foil": 0.29
+      "foil": 0.32
     },
     "RAD-141": {
       "normal": null,
-      "foil": 0.1
+      "foil": 0.08
     },
     "RAD-169": {
       "normal": null,
-      "foil": 69.5
+      "foil": 69.3
     },
     "RAD-023": {
       "normal": null,
-      "foil": 0.49
+      "foil": 0.52
     },
     "RAD-023a": {
       "normal": null,
-      "foil": 1.73
+      "foil": 1.62
     },
     "RAD-175": {
       "normal": null,
-      "foil": 100.63
+      "foil": 97.96
     },
     "RAD-153": {
       "normal": null,
-      "foil": 0.09
+      "foil": 0.08
     },
     "RAD-SP1": {
       "normal": null,
-      "foil": 13.95
+      "foil": 13.9
     },
     "RAD-015": {
       "normal": null,
@@ -1903,15 +1903,15 @@
     },
     "RAD-SP2": {
       "normal": null,
-      "foil": 9.46
+      "foil": 9.17
     },
     "RAD-079": {
-      "normal": 0.07,
-      "foil": 0.29
+      "normal": 0.08,
+      "foil": 0.3
     },
     "RAD-157": {
-      "normal": 0.08,
-      "foil": 0.28
+      "normal": 0.07,
+      "foil": 0.27
     },
     "RAD-130": {
       "normal": null,
@@ -1919,15 +1919,15 @@
     },
     "RAD-107": {
       "normal": null,
-      "foil": 0.77
+      "foil": 0.79
     },
     "RAD-158": {
       "normal": 0.09,
       "foil": 0.29
     },
     "RAD-159": {
-      "normal": 0.08,
-      "foil": 0.27
+      "normal": 0.09,
+      "foil": 0.26
     },
     "RAD-R04a": {
       "normal": null,
@@ -1939,19 +1939,19 @@
     },
     "RAD-168": {
       "normal": null,
-      "foil": 34.86
+      "foil": 34.94
     },
     "RAD-004": {
-      "normal": 0.04,
+      "normal": 0.05,
       "foil": 0.24
     },
     "RAD-084": {
       "normal": null,
-      "foil": 0.15
+      "foil": 0.13
     },
     "RAD-R05a": {
       "normal": null,
-      "foil": 2.53
+      "foil": 2.35
     },
     "RAD-R05": {
       "normal": 0.1,
@@ -1959,7 +1959,7 @@
     },
     "RAD-016": {
       "normal": null,
-      "foil": 0.14
+      "foil": 0.13
     },
     "RAD-025": {
       "normal": 0.07,
@@ -1967,11 +1967,11 @@
     },
     "RAD-131": {
       "normal": null,
-      "foil": 0.11
+      "foil": 0.12
     },
     "RAD-017": {
       "normal": null,
-      "foil": 0.13
+      "foil": 0.14
     },
     "RAD-018": {
       "normal": null,
@@ -1979,15 +1979,15 @@
     },
     "RAD-021a": {
       "normal": null,
-      "foil": 2.2
+      "foil": 2.07
     },
     "RAD-021": {
       "normal": null,
-      "foil": 0.66
+      "foil": 0.64
     },
     "RAD-152": {
       "normal": null,
-      "foil": 1.13
+      "foil": 1.18
     },
     "RAD-026": {
       "normal": 0.1,
@@ -1995,19 +1995,19 @@
     },
     "RAD-039": {
       "normal": null,
-      "foil": 0.14
+      "foil": 0.17
     },
     "RAD-109": {
       "normal": null,
-      "foil": 0.17
+      "foil": 0.2
     },
     "RAD-SP3": {
       "normal": null,
-      "foil": 9.25
+      "foil": 8.99
     },
     "RAD-109a": {
       "normal": null,
-      "foil": 1.62
+      "foil": 1.52
     },
     "RAD-047": {
       "normal": 0.06,
@@ -2018,7 +2018,7 @@
       "foil": 0.26
     },
     "RAD-117": {
-      "normal": 0.08,
+      "normal": 0.07,
       "foil": 0.16
     },
     "RAD-R01a": {
@@ -2031,7 +2031,7 @@
     },
     "RAD-085": {
       "normal": null,
-      "foil": 0.28
+      "foil": 0.3
     },
     "RAD-118": {
       "normal": 0.05,
@@ -2039,14 +2039,14 @@
     },
     "RAD-048": {
       "normal": 0.04,
-      "foil": 0.24
+      "foil": 0.23
     },
     "RAD-163": {
-      "normal": 0.1,
-      "foil": 0.39
+      "normal": 0.12,
+      "foil": 0.42
     },
     "RAD-119": {
-      "normal": 0.08,
+      "normal": 0.06,
       "foil": 0.25
     },
     "RAD-049": {
@@ -2055,7 +2055,7 @@
     },
     "RAD-027": {
       "normal": 0.05,
-      "foil": 0.21
+      "foil": 0.22
     },
     "RAD-143": {
       "normal": null,
@@ -2063,18 +2063,18 @@
     },
     "RAD-170": {
       "normal": null,
-      "foil": 97.03
+      "foil": 96.37
     },
     "RAD-091a": {
       "normal": null,
-      "foil": 0.97
+      "foil": 1.03
     },
     "RAD-091": {
       "normal": null,
-      "foil": 0.37
+      "foil": 0.4
     },
     "RAD-028": {
-      "normal": 0.09,
+      "normal": 0.08,
       "foil": 0.22
     },
     "RAD-154": {
@@ -2082,12 +2082,12 @@
       "foil": 0.89
     },
     "RAD-005": {
-      "normal": 0.04,
+      "normal": 0.05,
       "foil": 0.19
     },
     "RAD-110": {
       "normal": null,
-      "foil": 0.17
+      "foil": 0.19
     },
     "RAD-120": {
       "normal": 0.05,
@@ -2099,7 +2099,7 @@
     },
     "RAD-071": {
       "normal": 0.09,
-      "foil": 0.24
+      "foil": 0.25
     },
     "RAD-R06": {
       "normal": 0.07,
@@ -2107,7 +2107,7 @@
     },
     "RAD-R06a": {
       "normal": null,
-      "foil": 1.6
+      "foil": 1.64
     },
     "RAD-072": {
       "normal": 0.03,
@@ -2119,11 +2119,11 @@
     },
     "RAD-057": {
       "normal": 0.08,
-      "foil": 0.18
+      "foil": 0.17
     },
     "RAD-087": {
       "normal": null,
-      "foil": 0.23
+      "foil": 0.2
     },
     "RAD-007": {
       "normal": 0.06,
@@ -2135,7 +2135,7 @@
     },
     "RAD-144": {
       "normal": null,
-      "foil": 5.63
+      "foil": 5.9
     },
     "RAD-058": {
       "normal": 0.07,
@@ -2147,15 +2147,15 @@
     },
     "RAD-043a": {
       "normal": null,
-      "foil": 1.23
+      "foil": 1.18
     },
     "RAD-006": {
       "normal": 0.03,
-      "foil": 0.21
+      "foil": 0.2
     },
     "RAD-014": {
-      "normal": 0.08,
-      "foil": 0.29
+      "normal": 0.07,
+      "foil": 0.24
     },
     "RAD-097": {
       "normal": 0.05,
@@ -2163,11 +2163,11 @@
     },
     "RAD-098": {
       "normal": 0.06,
-      "foil": 0.19
+      "foil": 0.18
     },
     "RAD-075": {
       "normal": 0.07,
-      "foil": 0.2
+      "foil": 0.21
     },
     "RAD-088": {
       "normal": null,
@@ -2187,27 +2187,27 @@
     },
     "RAD-146": {
       "normal": null,
-      "foil": 2.21
+      "foil": 2.24
     },
     "RAD-060": {
-      "normal": 0.16,
-      "foil": 3.56
+      "normal": 0.18,
+      "foil": 3.5
     },
     "RAD-100": {
       "normal": 0.04,
       "foil": 0.19
     },
     "RAD-129": {
-      "normal": 0.45,
-      "foil": 2.67
+      "normal": 0.41,
+      "foil": 2.68
     },
     "RAD-037": {
       "normal": 0.07,
       "foil": 0.22
     },
     "RAD-101": {
-      "normal": 0.23,
-      "foil": 1.78
+      "normal": 0.22,
+      "foil": 1.76
     },
     "RAD-009": {
       "normal": 0.1,
@@ -2215,15 +2215,15 @@
     },
     "RAD-108": {
       "normal": null,
-      "foil": 0.15
+      "foil": 0.13
     },
     "RAD-102": {
-      "normal": 0.09,
-      "foil": 0.24
+      "normal": 0.11,
+      "foil": 0.25
     },
     "RAD-019": {
       "normal": null,
-      "foil": 0.09
+      "foil": 0.1
     },
     "RAD-062": {
       "normal": null,
@@ -2231,11 +2231,11 @@
     },
     "RAD-040": {
       "normal": null,
-      "foil": 0.09
+      "foil": 0.12
     },
     "RAD-041": {
       "normal": null,
-      "foil": 0.29
+      "foil": 0.31
     },
     "RAD-133": {
       "normal": null,
@@ -2243,23 +2243,23 @@
     },
     "RAD-133a": {
       "normal": null,
-      "foil": 1.1
+      "foil": 1.17
     },
     "RAD-029": {
-      "normal": 0.11,
-      "foil": 0.25
+      "normal": 0.09,
+      "foil": 0.26
     },
     "RAD-111": {
       "normal": null,
-      "foil": 0.06
+      "foil": 0.07
     },
     "RAD-020": {
       "normal": null,
-      "foil": 0.18
+      "foil": 0.21
     },
     "RAD-020a": {
       "normal": null,
-      "foil": 2.24
+      "foil": 2.35
     },
     "RAD-121": {
       "normal": 0.06,
@@ -2271,7 +2271,7 @@
     },
     "RAD-122": {
       "normal": 0.05,
-      "foil": 0.21
+      "foil": 0.2
     },
     "RAD-052": {
       "normal": 0.06,
@@ -2279,11 +2279,11 @@
     },
     "RAD-114": {
       "normal": null,
-      "foil": 0.62
+      "foil": 0.68
     },
     "RAD-114a": {
       "normal": null,
-      "foil": 5.06
+      "foil": 5.05
     },
     "RAD-030": {
       "normal": 0.04,
@@ -2291,7 +2291,7 @@
     },
     "RAD-064": {
       "normal": null,
-      "foil": 0.09
+      "foil": 0.1
     },
     "RAD-076": {
       "normal": 0.09,
@@ -2299,11 +2299,11 @@
     },
     "RAD-089": {
       "normal": null,
-      "foil": 0.11
+      "foil": 0.1
     },
     "RAD-008": {
-      "normal": 0.04,
-      "foil": 0.17
+      "normal": 0.03,
+      "foil": 0.16
     },
     "RAD-077": {
       "normal": 0.04,
@@ -2315,22 +2315,22 @@
     },
     "RAD-112": {
       "normal": null,
-      "foil": 0.13
+      "foil": 0.15
     },
     "RAD-177": {
       "normal": null,
-      "foil": 39.67
+      "foil": 39.17
     },
     "RAD-113": {
       "normal": null,
-      "foil": 0.9
+      "foil": 0.69
     },
     "RAD-078": {
       "normal": 0.05,
       "foil": 0.19
     },
     "RAD-032": {
-      "normal": 0.13,
+      "normal": 0.12,
       "foil": 0.64
     },
     "RAD-080": {
@@ -2355,19 +2355,19 @@
     },
     "RAD-044": {
       "normal": null,
-      "foil": 4.71
+      "foil": 4.83
     },
     "RAD-011": {
       "normal": 0.08,
-      "foil": 0.23
+      "foil": 0.24
     },
     "RAD-042": {
       "normal": null,
-      "foil": 0.2
+      "foil": 0.21
     },
     "RAD-042a": {
       "normal": null,
-      "foil": 4.46
+      "foil": 4.47
     },
     "RAD-104": {
       "normal": 0.05,
@@ -2375,23 +2375,23 @@
     },
     "RAD-123": {
       "normal": 0.04,
-      "foil": 0.24
+      "foil": 0.25
     },
     "RAD-134": {
       "normal": null,
-      "foil": 0.11
+      "foil": 0.12
     },
     "RAD-135": {
       "normal": null,
-      "foil": 0.11
+      "foil": 0.13
     },
     "RAD-092": {
       "normal": null,
-      "foil": 2.22
+      "foil": 2.31
     },
     "RAD-065a": {
       "normal": null,
-      "foil": 0.64
+      "foil": 0.67
     },
     "RAD-065": {
       "normal": null,
@@ -2411,11 +2411,11 @@
     },
     "RAD-149": {
       "normal": null,
-      "foil": 0.15
+      "foil": 0.13
     },
     "RAD-173": {
       "normal": null,
-      "foil": 88.33
+      "foil": 85.76
     },
     "RAD-054": {
       "normal": 0.04,
@@ -2423,15 +2423,15 @@
     },
     "RAD-022": {
       "normal": null,
-      "foil": 0.48
+      "foil": 0.55
     },
     "RAD-168s": {
       "normal": null,
-      "foil": 425.01
+      "foil": 432.87
     },
     "RAD-176s": {
       "normal": null,
-      "foil": 287.79
+      "foil": 274.23
     },
     "RAD-175s": {
       "normal": null,
@@ -2439,7 +2439,7 @@
     },
     "RAD-172s": {
       "normal": null,
-      "foil": 259.61
+      "foil": 240.3
     },
     "RAD-170s": {
       "normal": null,
@@ -2451,7 +2451,7 @@
     },
     "RAD-173s": {
       "normal": null,
-      "foil": 992.39
+      "foil": 960.27
     },
     "RAD-174s": {
       "normal": null,
@@ -2471,7 +2471,7 @@
     },
     "RAD-182s": {
       "normal": null,
-      "foil": 426.53
+      "foil": 431.46
     },
     "RAD-181s": {
       "normal": null,
@@ -2502,7 +2502,7 @@
       "foil": null
     },
     "RAD-T05": {
-      "normal": 0.15,
+      "normal": 0.14,
       "foil": null
     },
     "RAD-T06": {
@@ -2511,63 +2511,63 @@
     },
     "RAD-R04b": {
       "normal": null,
-      "foil": 2.93
+      "foil": 2.92
     },
     "RAD-R05b": {
       "normal": null,
-      "foil": 3.79
+      "foil": 3.75
     },
     "RAD-R06b": {
       "normal": null,
-      "foil": 3.73
+      "foil": 3.59
     },
     "RAD-R03b": {
       "normal": null,
-      "foil": 4.13
+      "foil": 4.04
     },
     "RAD-R02b": {
       "normal": null,
-      "foil": 5.01
+      "foil": 5.0
     },
     "RAD-R01b": {
       "normal": null,
-      "foil": 3.62
+      "foil": 3.47
     },
     "SFD-115": {
       "normal": null,
-      "foil": 0.28
+      "foil": 0.3
     },
     "SFD-186": {
       "normal": null,
-      "foil": 2.45
+      "foil": 2.47
     },
     "SFD-178": {
       "normal": null,
-      "foil": 2.17
+      "foil": 2.26
     },
     "SFD-059": {
       "normal": null,
-      "foil": 7.92
+      "foil": 8.18
     },
     "SFD-056": {
       "normal": null,
-      "foil": 0.43
+      "foil": 0.41
     },
     "SFD-051": {
       "normal": null,
-      "foil": 2.27
+      "foil": 2.1
     },
     "SFD-022": {
       "normal": null,
-      "foil": 0.9
+      "foil": 0.83
     },
     "SFD-033": {
-      "normal": 0.08,
-      "foil": 0.21
+      "normal": 0.09,
+      "foil": 0.2
     },
     "SFD-203": {
       "normal": null,
-      "foil": 0.14
+      "foil": 0.15
     },
     "SFD-201": {
       "normal": null,
@@ -2575,19 +2575,19 @@
     },
     "SFD-197": {
       "normal": null,
-      "foil": 0.19
+      "foil": 0.21
     },
     "SFD-195": {
       "normal": null,
-      "foil": 0.23
+      "foil": 0.25
     },
     "SFD-185": {
       "normal": null,
-      "foil": 0.16
+      "foil": 0.17
     },
     "SFD-128": {
       "normal": 0.08,
-      "foil": 0.22
+      "foil": 0.21
     },
     "SFD-113": {
       "normal": null,
@@ -2595,7 +2595,7 @@
     },
     "SFD-020": {
       "normal": null,
-      "foil": 0.19
+      "foil": 0.2
     },
     "SFD-034": {
       "normal": 0.07,
@@ -2603,55 +2603,55 @@
     },
     "SFD-227": {
       "normal": null,
-      "foil": 522.32
+      "foil": 516.36
     },
     "SFD-246": {
       "normal": null,
-      "foil": 116.98
+      "foil": 116.54
     },
     "SFD-249": {
       "normal": null,
-      "foil": 30.27
+      "foil": 30.06
     },
     "SFD-020a": {
       "normal": null,
-      "foil": 0.65
+      "foil": 0.64
     },
     "SFD-057": {
       "normal": null,
-      "foil": 29.02
+      "foil": 29.26
     },
     "SFD-057a": {
       "normal": null,
-      "foil": 28.55
+      "foil": 28.63
     },
     "SFD-095": {
       "normal": 0.06,
-      "foil": 0.23
+      "foil": 0.22
     },
     "SFD-111": {
       "normal": null,
-      "foil": 0.21
+      "foil": 0.22
     },
     "SFD-113a": {
       "normal": null,
-      "foil": 2.31
+      "foil": 2.35
     },
     "SFD-124": {
       "normal": 0.08,
-      "foil": 0.23
+      "foil": 0.22
     },
     "SFD-141": {
       "normal": null,
-      "foil": 0.18
+      "foil": 0.17
     },
     "SFD-141a": {
       "normal": null,
-      "foil": 1.15
+      "foil": 1.13
     },
     "SFD-227s": {
       "normal": null,
-      "foil": 5420.86
+      "foil": 5290.65
     },
     "SFD-181": {
       "normal": null,
@@ -2659,23 +2659,23 @@
     },
     "SFD-182": {
       "normal": null,
-      "foil": 0.4
+      "foil": 0.42
     },
     "SFD-183": {
       "normal": null,
-      "foil": 0.14
+      "foil": 0.13
     },
     "SFD-184": {
       "normal": null,
-      "foil": 1.25
+      "foil": 1.19
     },
     "SFD-187": {
       "normal": null,
-      "foil": 0.16
+      "foil": 0.17
     },
     "SFD-188": {
       "normal": null,
-      "foil": 3.92
+      "foil": 3.78
     },
     "SFD-189": {
       "normal": null,
@@ -2683,11 +2683,11 @@
     },
     "SFD-193": {
       "normal": null,
-      "foil": 0.14
+      "foil": 0.15
     },
     "SFD-196": {
       "normal": null,
-      "foil": 10.68
+      "foil": 10.74
     },
     "SFD-199": {
       "normal": null,
@@ -2695,11 +2695,11 @@
     },
     "SFD-205": {
       "normal": null,
-      "foil": 0.17
+      "foil": 0.16
     },
     "SFD-225": {
       "normal": null,
-      "foil": 233.41
+      "foil": 233.21
     },
     "SFD-225s": {
       "normal": null,
@@ -2707,23 +2707,23 @@
     },
     "SFD-234": {
       "normal": null,
-      "foil": 55.39
+      "foil": 54.79
     },
     "SFD-240": {
       "normal": null,
-      "foil": 29.1
+      "foil": 29.16
     },
     "SFD-244": {
       "normal": null,
-      "foil": 70.2
+      "foil": 69.42
     },
     "SFD-069": {
       "normal": 0.15,
-      "foil": 0.52
+      "foil": 0.53
     },
     "SFD-223": {
       "normal": null,
-      "foil": 142.3
+      "foil": 141.92
     },
     "SFD-223s": {
       "normal": null,
@@ -2731,7 +2731,7 @@
     },
     "SFD-232": {
       "normal": null,
-      "foil": 45.19
+      "foil": 45.0
     },
     "SFD-232s": {
       "normal": null,
@@ -2739,27 +2739,27 @@
     },
     "SFD-226": {
       "normal": null,
-      "foil": 42.1
+      "foil": 41.76
     },
     "SFD-231": {
       "normal": null,
-      "foil": 23.67
+      "foil": 23.71
     },
     "SFD-130": {
-      "normal": 0.12,
+      "normal": 0.11,
       "foil": 0.31
     },
     "SFD-155": {
-      "normal": 0.14,
-      "foil": 0.36
+      "normal": 0.15,
+      "foil": 0.37
     },
     "SFD-112": {
       "normal": null,
-      "foil": 0.16
+      "foil": 0.17
     },
     "SFD-167": {
       "normal": 0.14,
-      "foil": 0.28
+      "foil": 0.27
     },
     "SFD-099": {
       "normal": 0.07,
@@ -2775,11 +2775,11 @@
     },
     "SFD-103": {
       "normal": 0.08,
-      "foil": 0.21
+      "foil": 0.2
     },
     "SFD-122": {
-      "normal": 0.11,
-      "foil": 0.21
+      "normal": 0.12,
+      "foil": 0.2
     },
     "SFD-086": {
       "normal": null,
@@ -2787,27 +2787,27 @@
     },
     "SFD-169": {
       "normal": null,
-      "foil": 0.16
+      "foil": 0.15
     },
     "SFD-108": {
       "normal": 0.09,
-      "foil": 0.25
+      "foil": 0.24
     },
     "SFD-161": {
-      "normal": 0.25,
+      "normal": 0.27,
       "foil": 1.24
     },
     "SFD-116": {
       "normal": null,
-      "foil": 0.14
+      "foil": 0.17
     },
     "SFD-080": {
       "normal": null,
-      "foil": 4.02
+      "foil": 4.13
     },
     "SFD-119": {
       "normal": null,
-      "foil": 0.56
+      "foil": 0.55
     },
     "SFD-023": {
       "normal": null,
@@ -2815,47 +2815,47 @@
     },
     "SFD-024": {
       "normal": null,
-      "foil": 0.3
+      "foil": 0.31
     },
     "SFD-087": {
       "normal": null,
-      "foil": 1.61
+      "foil": 1.88
     },
     "SFD-107": {
       "normal": 0.05,
-      "foil": 0.21
+      "foil": 0.2
     },
     "SFD-119a": {
       "normal": null,
-      "foil": 0.68
+      "foil": 0.69
     },
     "SFD-126": {
       "normal": 0.08,
-      "foil": 0.19
+      "foil": 0.18
     },
     "SFD-133": {
-      "normal": 0.96,
-      "foil": 5.47
+      "normal": 1.04,
+      "foil": 5.64
     },
     "SFD-138": {
-      "normal": 0.16,
-      "foil": 0.27
+      "normal": 0.14,
+      "foil": 0.24
     },
     "SFD-145": {
       "normal": null,
-      "foil": 2.86
+      "foil": 2.75
     },
     "SFD-148": {
       "normal": null,
-      "foil": 0.73
+      "foil": 0.76
     },
     "SFD-148a": {
       "normal": null,
-      "foil": 1.51
+      "foil": 1.46
     },
     "SFD-150": {
       "normal": null,
-      "foil": 12.12
+      "foil": 11.83
     },
     "SFD-170": {
       "normal": null,
@@ -2863,15 +2863,15 @@
     },
     "SFD-170a": {
       "normal": null,
-      "foil": 0.62
+      "foil": 0.63
     },
     "SFD-180": {
       "normal": null,
-      "foil": 0.51
+      "foil": 0.53
     },
     "SFD-180a": {
       "normal": null,
-      "foil": 2.22
+      "foil": 2.06
     },
     "SFD-220": {
       "normal": 0.16,
@@ -2879,39 +2879,39 @@
     },
     "SFD-242": {
       "normal": null,
-      "foil": 45.2
+      "foil": 45.65
     },
     "SFD-251": {
       "normal": null,
-      "foil": 128.73
+      "foil": 130.05
     },
     "SFD-010": {
       "normal": 0.05,
-      "foil": 0.19
+      "foil": 0.18
     },
     "SFD-118": {
       "normal": null,
-      "foil": 1.6
+      "foil": 1.77
     },
     "SFD-171": {
       "normal": null,
-      "foil": 0.24
+      "foil": 0.23
     },
     "SFD-001": {
-      "normal": 0.11,
-      "foil": 0.22
+      "normal": 0.09,
+      "foil": 0.21
     },
     "SFD-048": {
       "normal": 0.17,
-      "foil": 1.44
+      "foil": 1.36
     },
     "SFD-018": {
       "normal": 0.08,
-      "foil": 0.24
+      "foil": 0.23
     },
     "SFD-049": {
       "normal": null,
-      "foil": 0.19
+      "foil": 0.17
     },
     "SFD-214": {
       "normal": 0.06,
@@ -2919,63 +2919,63 @@
     },
     "SFD-146": {
       "normal": null,
-      "foil": 0.2
+      "foil": 0.26
     },
     "SFD-082": {
       "normal": null,
-      "foil": 0.17
+      "foil": 0.18
     },
     "SFD-039": {
       "normal": 0.04,
       "foil": 0.17
     },
     "SFD-007": {
-      "normal": 0.1,
-      "foil": 0.25
+      "normal": 0.11,
+      "foil": 0.24
     },
     "SFD-045": {
-      "normal": 0.97,
-      "foil": 3.35
+      "normal": 0.87,
+      "foil": 3.41
     },
     "SFD-215": {
-      "normal": 0.11,
-      "foil": 0.38
+      "normal": 0.1,
+      "foil": 0.39
     },
     "SFD-236": {
       "normal": null,
-      "foil": 25.81
+      "foil": 25.63
     },
     "SFD-236s": {
       "normal": null,
-      "foil": 406.7
+      "foil": 404.37
     },
     "SFD-067": {
       "normal": 0.04,
-      "foil": 0.14
+      "foil": 0.13
     },
     "SFD-021": {
       "normal": null,
-      "foil": 4.79
+      "foil": 4.54
     },
     "SFD-025": {
       "normal": null,
-      "foil": 0.66
+      "foil": 0.67
     },
     "SFD-027": {
       "normal": null,
-      "foil": 1.58
+      "foil": 1.53
     },
     "SFD-040": {
-      "normal": 0.09,
-      "foil": 0.28
+      "normal": 0.07,
+      "foil": 0.27
     },
     "SFD-042": {
       "normal": 0.47,
-      "foil": 1.91
+      "foil": 1.95
     },
     "SFD-050a": {
       "normal": null,
-      "foil": 0.6
+      "foil": 0.63
     },
     "SFD-050": {
       "normal": null,
@@ -2983,31 +2983,31 @@
     },
     "SFD-054": {
       "normal": null,
-      "foil": 0.18
+      "foil": 0.19
     },
     "SFD-054a": {
       "normal": null,
-      "foil": 1.01
+      "foil": 1.0
     },
     "SFD-055": {
       "normal": null,
-      "foil": 0.13
+      "foil": 0.12
     },
     "SFD-058": {
       "normal": null,
-      "foil": 1.97
+      "foil": 1.95
     },
     "SFD-058a": {
       "normal": null,
-      "foil": 2.33
+      "foil": 2.34
     },
     "SFD-060": {
       "normal": null,
-      "foil": 0.85
+      "foil": 0.84
     },
     "SFD-062": {
       "normal": 0.05,
-      "foil": 0.21
+      "foil": 0.2
     },
     "SFD-063": {
       "normal": 0.07,
@@ -3015,11 +3015,11 @@
     },
     "SFD-071": {
       "normal": 0.11,
-      "foil": 0.28
+      "foil": 0.27
     },
     "SFD-073": {
       "normal": 0.08,
-      "foil": 0.21
+      "foil": 0.22
     },
     "SFD-075": {
       "normal": 0.09,
@@ -3031,19 +3031,19 @@
     },
     "SFD-082a": {
       "normal": null,
-      "foil": 0.65
+      "foil": 0.63
     },
     "SFD-084": {
       "normal": null,
-      "foil": 0.31
+      "foil": 0.34
     },
     "SFD-085": {
       "normal": null,
-      "foil": 0.23
+      "foil": 0.25
     },
     "SFD-085a": {
       "normal": null,
-      "foil": 1.26
+      "foil": 1.29
     },
     "SFD-100": {
       "normal": 0.06,
@@ -3051,15 +3051,15 @@
     },
     "SFD-243": {
       "normal": null,
-      "foil": 92.62
+      "foil": 92.89
     },
     "SFD-241": {
       "normal": null,
-      "foil": 37.04
+      "foil": 36.87
     },
     "SFD-233": {
       "normal": null,
-      "foil": 42.24
+      "foil": 40.91
     },
     "SFD-233s": {
       "normal": null,
@@ -3067,87 +3067,87 @@
     },
     "SFD-179": {
       "normal": null,
-      "foil": 1.57
+      "foil": 1.56
     },
     "SFD-177": {
       "normal": null,
-      "foil": 3.53
+      "foil": 3.71
     },
     "SFD-177a": {
       "normal": null,
-      "foil": 3.79
+      "foil": 3.73
     },
     "SFD-171a": {
       "normal": null,
-      "foil": 1.01
+      "foil": 1.03
     },
     "SFD-147": {
       "normal": null,
-      "foil": 3.29
+      "foil": 3.52
     },
     "SFD-120": {
       "normal": null,
-      "foil": 0.4
+      "foil": 0.39
     },
     "SFD-120a": {
       "normal": null,
-      "foil": 1.23
+      "foil": 1.11
     },
     "SFD-117": {
       "normal": null,
-      "foil": 0.71
+      "foil": 0.68
     },
     "SFD-176": {
       "normal": null,
-      "foil": 0.36
+      "foil": 0.37
     },
     "SFD-175": {
       "normal": null,
-      "foil": 0.36
+      "foil": 0.4
     },
     "SFD-174": {
       "normal": null,
-      "foil": 0.15
+      "foil": 0.14
     },
     "SFD-173": {
       "normal": null,
-      "foil": 0.28
+      "foil": 0.32
     },
     "SFD-172": {
       "normal": null,
-      "foil": 0.17
+      "foil": 0.15
     },
     "SFD-142": {
       "normal": null,
-      "foil": 0.1
+      "foil": 0.09
     },
     "SFD-140": {
       "normal": null,
-      "foil": 3.4
+      "foil": 3.12
     },
     "SFD-114": {
       "normal": null,
       "foil": 0.12
     },
     "SFD-061": {
-      "normal": 0.07,
-      "foil": 0.21
+      "normal": 0.06,
+      "foil": 0.2
     },
     "SFD-213": {
-      "normal": 0.11,
+      "normal": 0.12,
       "foil": 0.29
     },
     "SFD-029": {
       "normal": null,
-      "foil": 8.32
+      "foil": 7.92
     },
     "SFD-168": {
       "normal": 0.23,
-      "foil": 0.63
+      "foil": 0.65
     },
     "SFD-165": {
-      "normal": 0.23,
-      "foil": 1.08
+      "normal": 0.22,
+      "foil": 1.04
     },
     "SFD-164": {
       "normal": 0.13,
@@ -3155,51 +3155,51 @@
     },
     "SFD-157": {
       "normal": 0.03,
-      "foil": 0.13
+      "foil": 0.12
     },
     "SFD-151": {
       "normal": 0.05,
       "foil": 0.21
     },
     "SFD-136": {
-      "normal": 0.49,
+      "normal": 0.47,
       "foil": 2.41
     },
     "SFD-097": {
-      "normal": 0.22,
-      "foil": 1.84
+      "normal": 0.23,
+      "foil": 1.88
     },
     "SFD-076": {
       "normal": 0.09,
-      "foil": 0.29
+      "foil": 0.28
     },
     "SFD-077": {
       "normal": 0.12,
-      "foil": 0.39
+      "foil": 0.36
     },
     "SFD-032": {
-      "normal": 0.1,
+      "normal": 0.12,
       "foil": 0.41
     },
     "SFD-035": {
       "normal": 0.04,
-      "foil": 0.18
+      "foil": 0.19
     },
     "SFD-036": {
-      "normal": 0.18,
-      "foil": 0.5
+      "normal": 0.17,
+      "foil": 0.49
     },
     "SFD-041": {
       "normal": 0.09,
-      "foil": 0.22
+      "foil": 0.21
     },
     "SFD-044": {
       "normal": 0.11,
-      "foil": 0.21
+      "foil": 0.2
     },
     "SFD-053": {
       "normal": null,
-      "foil": 0.37
+      "foil": 0.42
     },
     "SFD-105": {
       "normal": 0.51,
@@ -3207,7 +3207,7 @@
     },
     "SFD-081": {
       "normal": null,
-      "foil": 0.27
+      "foil": 0.31
     },
     "SFD-083": {
       "normal": null,
@@ -3215,15 +3215,15 @@
     },
     "SFD-089": {
       "normal": null,
-      "foil": 0.53
+      "foil": 0.56
     },
     "SFD-089a": {
       "normal": null,
-      "foil": 1.13
+      "foil": 1.22
     },
     "SFD-090": {
       "normal": null,
-      "foil": 1.08
+      "foil": 1.37
     },
     "SFD-110": {
       "normal": null,
@@ -3231,23 +3231,23 @@
     },
     "SFD-110a": {
       "normal": null,
-      "foil": 1.29
+      "foil": 1.28
     },
     "SFD-139": {
       "normal": null,
-      "foil": 2.35
+      "foil": 2.24
     },
     "SFD-143": {
       "normal": null,
-      "foil": 0.16
+      "foil": 0.15
     },
     "SFD-143a": {
       "normal": null,
-      "foil": 0.79
+      "foil": 0.76
     },
     "SFD-028a": {
       "normal": null,
-      "foil": 0.76
+      "foil": 0.74
     },
     "SFD-028": {
       "normal": null,
@@ -3255,39 +3255,39 @@
     },
     "SFD-029a": {
       "normal": null,
-      "foil": 8.8
+      "foil": 8.56
     },
     "SFD-250": {
       "normal": null,
-      "foil": 30.11
+      "foil": 29.7
     },
     "SFD-248": {
       "normal": null,
-      "foil": 84.37
+      "foil": 82.59
     },
     "SFD-247": {
       "normal": null,
-      "foil": 95.82
+      "foil": 95.21
     },
     "SFD-245": {
       "normal": null,
-      "foil": 39.66
+      "foil": 39.24
     },
     "SFD-239s": {
       "normal": null,
-      "foil": 905.8
+      "foil": 899.01
     },
     "SFD-239": {
       "normal": null,
-      "foil": 75.05
+      "foil": 74.32
     },
     "SFD-238": {
       "normal": null,
-      "foil": 34.47
+      "foil": 33.96
     },
     "SFD-229": {
       "normal": null,
-      "foil": 30.98
+      "foil": 30.76
     },
     "SFD-224s": {
       "normal": null,
@@ -3295,11 +3295,11 @@
     },
     "SFD-224": {
       "normal": null,
-      "foil": 41.02
+      "foil": 40.85
     },
     "SFD-222": {
       "normal": null,
-      "foil": 53.42
+      "foil": 53.12
     },
     "SFD-002": {
       "normal": 0.04,
@@ -3307,11 +3307,11 @@
     },
     "SFD-190": {
       "normal": null,
-      "foil": 0.45
+      "foil": 0.44
     },
     "SFD-003": {
-      "normal": 0.13,
-      "foil": 0.27
+      "normal": 0.11,
+      "foil": 0.26
     },
     "SFD-004": {
       "normal": 0.07,
@@ -3327,15 +3327,15 @@
     },
     "SFD-191": {
       "normal": null,
-      "foil": 0.39
+      "foil": 0.36
     },
     "SFD-008": {
       "normal": 0.04,
-      "foil": 0.14
+      "foil": 0.13
     },
     "SFD-192": {
       "normal": null,
-      "foil": 0.44
+      "foil": 0.47
     },
     "SFD-009": {
       "normal": 0.05,
@@ -3343,34 +3343,34 @@
     },
     "SFD-011": {
       "normal": 0.1,
-      "foil": 0.22
+      "foil": 0.21
     },
     "SFD-012": {
       "normal": 0.09,
-      "foil": 0.48
+      "foil": 0.46
     },
     "SFD-013": {
-      "normal": 0.11,
+      "normal": 0.12,
       "foil": 0.31
     },
     "SFD-014": {
       "normal": 0.11,
-      "foil": 0.22
+      "foil": 0.21
     },
     "SFD-015": {
       "normal": 0.1,
-      "foil": 0.22
+      "foil": 0.21
     },
     "SFD-016": {
-      "normal": 0.12,
+      "normal": 0.11,
       "foil": 0.18
     },
     "SFD-194": {
       "normal": null,
-      "foil": 0.82
+      "foil": 0.84
     },
     "SFD-017": {
-      "normal": 0.08,
+      "normal": 0.09,
       "foil": 0.18
     },
     "SFD-019": {
@@ -3379,15 +3379,15 @@
     },
     "SFD-198": {
       "normal": null,
-      "foil": 18.59
+      "foil": 18.29
     },
     "SFD-026": {
       "normal": null,
-      "foil": 0.18
+      "foil": 0.17
     },
     "SFD-026a": {
       "normal": null,
-      "foil": 0.74
+      "foil": 0.79
     },
     "SFD-200": {
       "normal": null,
@@ -3395,19 +3395,19 @@
     },
     "SFD-030": {
       "normal": null,
-      "foil": 4.46
+      "foil": 4.48
     },
     "SFD-121": {
-      "normal": 0.05,
-      "foil": 0.16
+      "normal": 0.04,
+      "foil": 0.14
     },
     "SFD-202": {
       "normal": null,
-      "foil": 0.84
+      "foil": 0.86
     },
     "SFD-144": {
       "normal": null,
-      "foil": 0.17
+      "foil": 0.16
     },
     "SFD-204": {
       "normal": null,
@@ -3415,11 +3415,11 @@
     },
     "SFD-149": {
       "normal": null,
-      "foil": 8.49
+      "foil": 8.42
     },
     "SFD-149a": {
       "normal": null,
-      "foil": 9.93
+      "foil": 9.56
     },
     "SFD-123": {
       "normal": 0.05,
@@ -3427,31 +3427,31 @@
     },
     "SFD-206": {
       "normal": null,
-      "foil": 3.92
+      "foil": 3.98
     },
     "SFD-125": {
       "normal": 0.06,
       "foil": 0.16
     },
     "SFD-031": {
-      "normal": 0.1,
-      "foil": 0.19
+      "normal": 0.09,
+      "foil": 0.18
     },
     "SFD-127": {
       "normal": 0.02,
-      "foil": 0.12
+      "foil": 0.11
     },
     "SFD-037": {
       "normal": 0.03,
-      "foil": 0.11
+      "foil": 0.1
     },
     "SFD-129": {
       "normal": 0.07,
-      "foil": 0.18
+      "foil": 0.17
     },
     "SFD-131": {
       "normal": 0.11,
-      "foil": 0.23
+      "foil": 0.22
     },
     "SFD-038": {
       "normal": 0.06,
@@ -3459,18 +3459,18 @@
     },
     "SFD-132": {
       "normal": 0.11,
-      "foil": 0.22
+      "foil": 0.21
     },
     "SFD-134": {
       "normal": 0.1,
-      "foil": 0.21
+      "foil": 0.2
     },
     "SFD-135": {
-      "normal": 0.1,
-      "foil": 0.25
+      "normal": 0.09,
+      "foil": 0.24
     },
     "SFD-043": {
-      "normal": 0.27,
+      "normal": 0.24,
       "foil": 0.75
     },
     "SFD-137": {
@@ -3479,7 +3479,7 @@
     },
     "SFD-046": {
       "normal": 0.15,
-      "foil": 0.38
+      "foil": 0.37
     },
     "SFD-047": {
       "normal": 0.06,
@@ -3491,11 +3491,11 @@
     },
     "SFD-152": {
       "normal": 0.05,
-      "foil": 0.14
+      "foil": 0.13
     },
     "SFD-153": {
       "normal": 0.09,
-      "foil": 0.25
+      "foil": 0.24
     },
     "SFD-154": {
       "normal": 0.1,
@@ -3511,7 +3511,7 @@
     },
     "SFD-065": {
       "normal": 0.06,
-      "foil": 0.23
+      "foil": 0.22
     },
     "SFD-158": {
       "normal": 0.07,
@@ -3519,7 +3519,7 @@
     },
     "SFD-066": {
       "normal": 0.09,
-      "foil": 0.24
+      "foil": 0.23
     },
     "SFD-068": {
       "normal": 0.05,
@@ -3527,35 +3527,35 @@
     },
     "SFD-159": {
       "normal": 0.07,
-      "foil": 0.25
+      "foil": 0.26
     },
     "SFD-070": {
       "normal": 0.14,
-      "foil": 0.41
+      "foil": 0.4
     },
     "SFD-160": {
       "normal": 0.05,
-      "foil": 0.17
+      "foil": 0.16
     },
     "SFD-072": {
       "normal": 0.1,
-      "foil": 0.31
+      "foil": 0.3
     },
     "SFD-074": {
       "normal": 0.21,
-      "foil": 0.71
+      "foil": 0.72
     },
     "SFD-162": {
-      "normal": 0.13,
+      "normal": 0.14,
       "foil": 0.19
     },
     "SFD-078": {
       "normal": 0.06,
-      "foil": 0.2
+      "foil": 0.19
     },
     "SFD-163": {
-      "normal": 0.42,
-      "foil": 1.51
+      "normal": 0.45,
+      "foil": 1.46
     },
     "SFD-166": {
       "normal": 0.12,
@@ -3563,11 +3563,11 @@
     },
     "SFD-088": {
       "normal": null,
-      "foil": 0.77
+      "foil": 0.76
     },
     "SFD-088a": {
       "normal": null,
-      "foil": 1.56
+      "foil": 1.45
     },
     "SFD-092": {
       "normal": 0.04,
@@ -3575,10 +3575,10 @@
     },
     "SFD-207": {
       "normal": 0.11,
-      "foil": 0.37
+      "foil": 0.36
     },
     "SFD-208": {
-      "normal": 0.13,
+      "normal": 0.14,
       "foil": 0.26
     },
     "SFD-209": {
@@ -3587,14 +3587,14 @@
     },
     "SFD-210": {
       "normal": 0.1,
-      "foil": 0.3
+      "foil": 0.29
     },
     "SFD-211": {
       "normal": 0.1,
       "foil": 0.22
     },
     "SFD-212": {
-      "normal": 0.14,
+      "normal": 0.13,
       "foil": 0.31
     },
     "SFD-216": {
@@ -3602,15 +3602,15 @@
       "foil": 0.62
     },
     "SFD-217": {
-      "normal": 0.14,
-      "foil": 0.57
+      "normal": 0.17,
+      "foil": 0.56
     },
     "SFD-218": {
-      "normal": 0.13,
+      "normal": 0.15,
       "foil": 0.58
     },
     "SFD-219": {
-      "normal": 0.1,
+      "normal": 0.09,
       "foil": 0.24
     },
     "SFD-221": {
@@ -3639,15 +3639,15 @@
     },
     "SFD-104": {
       "normal": 0.05,
-      "foil": 0.14
+      "foil": 0.13
     },
     "SFD-106": {
       "normal": 0.11,
-      "foil": 0.27
+      "foil": 0.26
     },
     "SFD-109": {
       "normal": null,
-      "foil": 0.28
+      "foil": 0.29
     },
     "SFD-237s": {
       "normal": null,
@@ -3655,19 +3655,19 @@
     },
     "SFD-237": {
       "normal": null,
-      "foil": 36.94
+      "foil": 36.69
     },
     "SFD-235": {
       "normal": null,
-      "foil": 34.91
+      "foil": 34.56
     },
     "SFD-235s": {
       "normal": null,
-      "foil": 571.29
+      "foil": 570.61
     },
     "SFD-230": {
       "normal": null,
-      "foil": 87.56
+      "foil": 87.18
     },
     "SFD-230s": {
       "normal": null,
@@ -3675,11 +3675,11 @@
     },
     "SFD-228": {
       "normal": null,
-      "foil": 43.35
+      "foil": 42.89
     },
     "SFD-228s": {
       "normal": null,
-      "foil": 485.52
+      "foil": 483.87
     },
     "SFD-R04": {
       "normal": 0.11,
@@ -3710,7 +3710,7 @@
       "foil": null
     },
     "SFD-T02": {
-      "normal": 0.34,
+      "normal": 0.35,
       "foil": null
     },
     "SFD-T03": {
@@ -3719,11 +3719,11 @@
     },
     "SFD-R01a": {
       "normal": null,
-      "foil": 1.38
+      "foil": 1.39
     },
     "SFD-R02a": {
       "normal": null,
-      "foil": 3.56
+      "foil": 3.45
     },
     "SFD-R03a": {
       "normal": null,
@@ -3731,15 +3731,15 @@
     },
     "SFD-R04a": {
       "normal": null,
-      "foil": 1.43
+      "foil": 1.35
     },
     "SFD-R05a": {
       "normal": null,
-      "foil": 2.92
+      "foil": 2.93
     },
     "SFD-R06a": {
       "normal": null,
-      "foil": 2.64
+      "foil": 2.61
     },
     "SFD-R01b": {
       "normal": null,
@@ -3751,7 +3751,7 @@
     },
     "SFD-R03b": {
       "normal": null,
-      "foil": 10.61
+      "foil": 10.55
     },
     "SFD-R04b": {
       "normal": null,
@@ -3763,19 +3763,19 @@
     },
     "SFD-R06b": {
       "normal": null,
-      "foil": 6.28
+      "foil": 6.35
     },
     "UNL-147": {
       "normal": null,
-      "foil": 45.62
+      "foil": 46.39
     },
     "UNL-189": {
       "normal": null,
-      "foil": 0.18
+      "foil": 0.17
     },
     "UNL-197": {
       "normal": null,
-      "foil": 0.16
+      "foil": 0.15
     },
     "UNL-201": {
       "normal": null,
@@ -3795,47 +3795,47 @@
     },
     "UNL-060": {
       "normal": null,
-      "foil": 14.98
+      "foil": 14.22
     },
     "UNL-074": {
-      "normal": 0.19,
-      "foil": 0.51
+      "normal": 0.18,
+      "foil": 0.49
     },
     "UNL-061": {
       "normal": 0.05,
       "foil": 0.2
     },
     "UNL-131": {
-      "normal": 0.36,
-      "foil": 2.56
+      "normal": 0.35,
+      "foil": 2.61
     },
     "UNL-190": {
       "normal": null,
-      "foil": 1.88
+      "foil": 1.99
     },
     "UNL-177": {
       "normal": null,
-      "foil": 0.88
+      "foil": 0.91
     },
     "UNL-059": {
       "normal": null,
-      "foil": 0.92
+      "foil": 0.95
     },
     "UNL-094": {
       "normal": 0.04,
-      "foil": 0.22
+      "foil": 0.23
     },
     "UNL-114": {
       "normal": null,
-      "foil": 2.65
+      "foil": 2.6
     },
     "UNL-199": {
       "normal": null,
-      "foil": 0.12
+      "foil": 0.14
     },
     "UNL-200": {
       "normal": null,
-      "foil": 4.85
+      "foil": 4.77
     },
     "UNL-236s": {
       "normal": null,
@@ -3843,7 +3843,7 @@
     },
     "UNL-147a": {
       "normal": null,
-      "foil": 57.36
+      "foil": 56.68
     },
     "UNL-047": {
       "normal": 0.09,
@@ -3851,19 +3851,19 @@
     },
     "UNL-002": {
       "normal": 0.09,
-      "foil": 0.34
+      "foil": 0.33
     },
     "UNL-193": {
       "normal": null,
-      "foil": 0.11
+      "foil": 0.1
     },
     "UNL-120": {
       "normal": null,
-      "foil": 40.89
+      "foil": 41.33
     },
     "UNL-120a": {
       "normal": null,
-      "foil": 45.67
+      "foil": 45.57
     },
     "UNL-080": {
       "normal": null,
@@ -3871,39 +3871,39 @@
     },
     "UNL-187": {
       "normal": null,
-      "foil": 0.16
+      "foil": 0.14
     },
     "UNL-090": {
       "normal": null,
-      "foil": 2.18
+      "foil": 2.22
     },
     "UNL-182": {
       "normal": null,
-      "foil": 0.81
+      "foil": 0.8
     },
     "UNL-142": {
       "normal": null,
-      "foil": 0.18
+      "foil": 0.19
     },
     "UNL-173": {
       "normal": null,
       "foil": 4.89
     },
     "UNL-007": {
-      "normal": 0.08,
+      "normal": 0.07,
       "foil": 0.18
     },
     "UNL-089": {
       "normal": null,
-      "foil": 1.2
+      "foil": 1.18
     },
     "UNL-089a": {
       "normal": null,
-      "foil": 1.88
+      "foil": 1.83
     },
     "UNL-050": {
       "normal": null,
-      "foil": 0.11
+      "foil": 0.12
     },
     "UNL-096": {
       "normal": 0.04,
@@ -3911,11 +3911,11 @@
     },
     "UNL-192": {
       "normal": null,
-      "foil": 1.69
+      "foil": 1.82
     },
     "UNL-115": {
       "normal": null,
-      "foil": 0.23
+      "foil": 0.24
     },
     "UNL-009": {
       "normal": 0.07,
@@ -3927,19 +3927,19 @@
     },
     "UNL-022": {
       "normal": null,
-      "foil": 0.29
+      "foil": 0.28
     },
     "UNL-022a": {
       "normal": null,
-      "foil": 12.93
+      "foil": 12.9
     },
     "UNL-059a": {
       "normal": null,
-      "foil": 1.8
+      "foil": 1.76
     },
     "UNL-060a": {
       "normal": null,
-      "foil": 17.93
+      "foil": 17.97
     },
     "UNL-122": {
       "normal": 0.05,
@@ -3955,11 +3955,11 @@
     },
     "UNL-149a": {
       "normal": null,
-      "foil": 2.73
+      "foil": 2.76
     },
     "UNL-169": {
       "normal": null,
-      "foil": 0.43
+      "foil": 0.44
     },
     "UNL-170": {
       "normal": null,
@@ -3967,47 +3967,47 @@
     },
     "UNL-177a": {
       "normal": null,
-      "foil": 1.28
+      "foil": 1.23
     },
     "UNL-181": {
       "normal": null,
-      "foil": 0.13
+      "foil": 0.12
     },
     "UNL-230": {
       "normal": null,
-      "foil": 66.33
+      "foil": 67.03
     },
     "UNL-230s": {
       "normal": null,
-      "foil": 524.39
+      "foil": 523.56
     },
     "UNL-233": {
       "normal": null,
-      "foil": 48.31
+      "foil": 48.13
     },
     "UNL-233s": {
       "normal": null,
-      "foil": 396.01
+      "foil": 398.34
     },
     "UNL-234": {
       "normal": null,
-      "foil": 176.99
+      "foil": 178.39
     },
     "UNL-234s": {
       "normal": null,
-      "foil": 1760.59
+      "foil": 1787.57
     },
     "UNL-236": {
       "normal": null,
-      "foil": 61.82
+      "foil": 60.9
     },
     "UNL-145": {
       "normal": null,
-      "foil": 3.49
+      "foil": 3.41
     },
     "UNL-027": {
       "normal": null,
-      "foil": 0.41
+      "foil": 0.42
     },
     "UNL-051": {
       "normal": null,
@@ -4019,19 +4019,19 @@
     },
     "UNL-237": {
       "normal": null,
-      "foil": 31.94
+      "foil": 31.82
     },
     "UNL-237s": {
       "normal": null,
-      "foil": 425.73
+      "foil": 422.73
     },
     "UNL-203": {
       "normal": null,
-      "foil": 0.12
+      "foil": 0.15
     },
     "UNL-198": {
       "normal": null,
-      "foil": 14.32
+      "foil": 14.1
     },
     "UNL-011": {
       "normal": 0.09,
@@ -4043,27 +4043,27 @@
     },
     "UNL-179": {
       "normal": null,
-      "foil": 22.22
+      "foil": 22.12
     },
     "UNL-003": {
-      "normal": 0.06,
-      "foil": 0.23
+      "normal": 0.05,
+      "foil": 0.24
     },
     "UNL-030": {
       "normal": null,
-      "foil": 0.29
+      "foil": 0.34
     },
     "UNL-030a": {
       "normal": null,
-      "foil": 1.4
+      "foil": 1.39
     },
     "UNL-037": {
       "normal": 0.05,
-      "foil": 0.13
+      "foil": 0.14
     },
     "UNL-058a": {
       "normal": null,
-      "foil": 4.21
+      "foil": 4.17
     },
     "UNL-058": {
       "normal": null,
@@ -4074,44 +4074,44 @@
       "foil": 0.15
     },
     "UNL-072": {
-      "normal": 0.11,
-      "foil": 0.21
+      "normal": 0.1,
+      "foil": 0.22
     },
     "UNL-087": {
       "normal": null,
-      "foil": 1.91
+      "foil": 1.98
     },
     "UNL-087a": {
       "normal": null,
-      "foil": 2.77
+      "foil": 2.76
     },
     "UNL-051a": {
       "normal": null,
-      "foil": 1.04
+      "foil": 1.08
     },
     "UNL-088": {
       "normal": null,
-      "foil": 0.61
+      "foil": 0.63
     },
     "UNL-090a": {
       "normal": null,
-      "foil": 4.64
+      "foil": 4.75
     },
     "UNL-092": {
-      "normal": 0.07,
+      "normal": 0.06,
       "foil": 0.17
     },
     "UNL-101": {
-      "normal": 0.13,
+      "normal": 0.14,
       "foil": 0.21
     },
     "UNL-113": {
       "normal": null,
-      "foil": 0.16
+      "foil": 0.15
     },
     "UNL-113a": {
       "normal": null,
-      "foil": 2.0
+      "foil": 1.97
     },
     "UNL-119": {
       "normal": null,
@@ -4119,27 +4119,27 @@
     },
     "UNL-119a": {
       "normal": null,
-      "foil": 1.31
+      "foil": 1.3
     },
     "UNL-128": {
-      "normal": 0.18,
-      "foil": 1.08
+      "normal": 0.19,
+      "foil": 0.97
     },
     "UNL-130": {
       "normal": 0.03,
       "foil": 0.12
     },
     "UNL-137": {
-      "normal": 0.16,
+      "normal": 0.18,
       "foil": 0.43
     },
     "UNL-138": {
       "normal": 0.21,
-      "foil": 0.78
+      "foil": 0.79
     },
     "UNL-145a": {
       "normal": null,
-      "foil": 12.85
+      "foil": 12.91
     },
     "UNL-148": {
       "normal": null,
@@ -4147,7 +4147,7 @@
     },
     "UNL-154": {
       "normal": 0.04,
-      "foil": 0.19
+      "foil": 0.18
     },
     "UNL-156": {
       "normal": 0.06,
@@ -4158,8 +4158,8 @@
       "foil": 0.1
     },
     "UNL-160": {
-      "normal": 0.06,
-      "foil": 0.23
+      "normal": 0.08,
+      "foil": 0.22
     },
     "UNL-166": {
       "normal": 0.07,
@@ -4167,7 +4167,7 @@
     },
     "UNL-183": {
       "normal": null,
-      "foil": 0.16
+      "foil": 0.12
     },
     "UNL-185": {
       "normal": null,
@@ -4175,15 +4175,15 @@
     },
     "UNL-191": {
       "normal": null,
-      "foil": 0.12
+      "foil": 0.13
     },
     "UNL-204": {
       "normal": null,
-      "foil": 0.48
+      "foil": 0.49
     },
     "UNL-220": {
       "normal": null,
-      "foil": 91.28
+      "foil": 90.06
     },
     "UNL-221": {
       "normal": null,
@@ -4191,35 +4191,35 @@
     },
     "UNL-222": {
       "normal": null,
-      "foil": 148.05
+      "foil": 146.58
     },
     "UNL-223": {
       "normal": null,
-      "foil": 78.99
+      "foil": 78.73
     },
     "UNL-224": {
       "normal": null,
-      "foil": 82.7
+      "foil": 80.66
     },
     "UNL-225": {
       "normal": null,
-      "foil": 96.58
+      "foil": 95.84
     },
     "UNL-077": {
       "normal": 0.15,
       "foil": 0.21
     },
     "UNL-168": {
-      "normal": 0.09,
+      "normal": 0.1,
       "foil": 0.24
     },
     "UNL-042": {
-      "normal": 0.26,
-      "foil": 1.34
+      "normal": 0.27,
+      "foil": 1.31
     },
     "UNL-046": {
-      "normal": 0.13,
-      "foil": 0.22
+      "normal": 0.14,
+      "foil": 0.23
     },
     "UNL-008": {
       "normal": 0.05,
@@ -4235,11 +4235,11 @@
     },
     "UNL-118a": {
       "normal": null,
-      "foil": 29.03
+      "foil": 29.19
     },
     "UNL-188": {
       "normal": null,
-      "foil": 0.55
+      "foil": 0.53
     },
     "UNL-019": {
       "normal": null,
@@ -4247,18 +4247,18 @@
     },
     "UNL-213": {
       "normal": 0.09,
-      "foil": 0.19
+      "foil": 0.18
     },
     "UNL-219": {
       "normal": 0.06,
-      "foil": 0.22
+      "foil": 0.21
     },
     "UNL-214": {
-      "normal": 0.1,
+      "normal": 0.11,
       "foil": 0.24
     },
     "UNL-212": {
-      "normal": 0.13,
+      "normal": 0.12,
       "foil": 0.28
     },
     "UNL-006": {
@@ -4267,11 +4267,11 @@
     },
     "UNL-028": {
       "normal": null,
-      "foil": 13.58
+      "foil": 13.59
     },
     "UNL-028a": {
       "normal": null,
-      "foil": 15.42
+      "foil": 15.73
     },
     "UNL-031": {
       "normal": 0.05,
@@ -4283,14 +4283,14 @@
     },
     "UNL-118": {
       "normal": null,
-      "foil": 25.06
+      "foil": 25.08
     },
     "UNL-134": {
       "normal": 0.16,
       "foil": 1.0
     },
     "UNL-209": {
-      "normal": 0.11,
+      "normal": 0.13,
       "foil": 0.28
     },
     "UNL-210": {
@@ -4315,7 +4315,7 @@
     },
     "UNL-179a": {
       "normal": null,
-      "foil": 25.75
+      "foil": 25.84
     },
     "UNL-086": {
       "normal": null,
@@ -4334,7 +4334,7 @@
       "foil": 0.21
     },
     "UNL-034": {
-      "normal": 0.06,
+      "normal": 0.05,
       "foil": 0.21
     },
     "UNL-091": {
@@ -4351,7 +4351,7 @@
     },
     "UNL-184": {
       "normal": null,
-      "foil": 3.31
+      "foil": 3.32
     },
     "UNL-165": {
       "normal": 0.34,
@@ -4359,11 +4359,11 @@
     },
     "UNL-024": {
       "normal": null,
-      "foil": 0.28
+      "foil": 0.27
     },
     "UNL-024a": {
       "normal": null,
-      "foil": 2.33
+      "foil": 2.32
     },
     "UNL-043": {
       "normal": 0.06,
@@ -4375,27 +4375,27 @@
     },
     "UNL-143a": {
       "normal": null,
-      "foil": 4.81
+      "foil": 4.9
     },
     "UNL-180": {
       "normal": null,
-      "foil": 12.93
+      "foil": 12.87
     },
     "UNL-208": {
-      "normal": 0.06,
+      "normal": 0.07,
       "foil": 0.19
     },
     "UNL-029": {
       "normal": null,
-      "foil": 0.68
+      "foil": 0.65
     },
     "UNL-053": {
       "normal": null,
-      "foil": 4.08
+      "foil": 3.86
     },
     "UNL-116": {
       "normal": null,
-      "foil": 0.29
+      "foil": 0.3
     },
     "UNL-229": {
       "normal": null,
@@ -4407,11 +4407,11 @@
     },
     "UNL-079a": {
       "normal": null,
-      "foil": 5.7
+      "foil": 5.63
     },
     "UNL-226s": {
       "normal": null,
-      "foil": 628.36
+      "foil": 626.73
     },
     "UNL-228s": {
       "normal": null,
@@ -4423,7 +4423,7 @@
     },
     "UNL-231": {
       "normal": null,
-      "foil": 31.68
+      "foil": 31.64
     },
     "UNL-005": {
       "normal": 0.06,
@@ -4434,7 +4434,7 @@
       "foil": 0.19
     },
     "UNL-124": {
-      "normal": 0.07,
+      "normal": 0.08,
       "foil": 0.18
     },
     "UNL-045": {
@@ -4459,15 +4459,15 @@
     },
     "UNL-111": {
       "normal": null,
-      "foil": 0.17
+      "foil": 0.18
     },
     "UNL-172": {
       "normal": null,
-      "foil": 0.31
+      "foil": 0.32
     },
     "UNL-172a": {
       "normal": null,
-      "foil": 2.66
+      "foil": 2.6
     },
     "UNL-054": {
       "normal": null,
@@ -4475,14 +4475,14 @@
     },
     "UNL-025": {
       "normal": null,
-      "foil": 0.19
+      "foil": 0.17
     },
     "UNL-085": {
       "normal": null,
       "foil": 0.13
     },
     "UNL-103": {
-      "normal": 0.15,
+      "normal": 0.17,
       "foil": 0.46
     },
     "UNL-133": {
@@ -4507,14 +4507,14 @@
     },
     "UNL-026": {
       "normal": null,
-      "foil": 0.13
+      "foil": 0.12
     },
     "UNL-029a": {
       "normal": null,
-      "foil": 1.1
+      "foil": 1.06
     },
     "UNL-078": {
-      "normal": 3.57,
+      "normal": 3.6,
       "foil": 8.03
     },
     "UNL-100": {
@@ -4523,7 +4523,7 @@
     },
     "UNL-116a": {
       "normal": null,
-      "foil": 1.91
+      "foil": 1.93
     },
     "UNL-121": {
       "normal": 0.1,
@@ -4534,16 +4534,16 @@
       "foil": 0.16
     },
     "UNL-155": {
-      "normal": 0.05,
+      "normal": 0.06,
       "foil": 0.19
     },
     "UNL-176": {
       "normal": null,
-      "foil": 2.13
+      "foil": 2.12
     },
     "UNL-176a": {
       "normal": null,
-      "foil": 11.68
+      "foil": 11.71
     },
     "UNL-178": {
       "normal": null,
@@ -4551,11 +4551,11 @@
     },
     "UNL-178a": {
       "normal": null,
-      "foil": 1.33
+      "foil": 1.31
     },
     "UNL-196": {
       "normal": null,
-      "foil": 0.99
+      "foil": 0.98
     },
     "UNL-202": {
       "normal": null,
@@ -4567,15 +4567,15 @@
     },
     "UNL-226": {
       "normal": null,
-      "foil": 46.09
+      "foil": 44.9
     },
     "UNL-227": {
       "normal": null,
-      "foil": 69.32
+      "foil": 68.95
     },
     "UNL-228": {
       "normal": null,
-      "foil": 68.57
+      "foil": 67.37
     },
     "UNL-231s": {
       "normal": null,
@@ -4583,15 +4583,15 @@
     },
     "UNL-232": {
       "normal": null,
-      "foil": 150.55
+      "foil": 148.36
     },
     "UNL-232s": {
       "normal": null,
-      "foil": 638.67
+      "foil": 633.89
     },
     "UNL-235": {
       "normal": null,
-      "foil": 116.65
+      "foil": 115.52
     },
     "UNL-235s": {
       "normal": null,
@@ -4614,8 +4614,8 @@
       "foil": 0.23
     },
     "UNL-010": {
-      "normal": 0.07,
-      "foil": 0.17
+      "normal": 0.06,
+      "foil": 0.16
     },
     "UNL-049": {
       "normal": null,
@@ -4623,23 +4623,23 @@
     },
     "UNL-141": {
       "normal": null,
-      "foil": 0.76
+      "foil": 0.71
     },
     "UNL-084": {
       "normal": null,
-      "foil": 0.21
+      "foil": 0.24
     },
     "UNL-175": {
       "normal": null,
-      "foil": 0.17
+      "foil": 0.19
     },
     "UNL-194": {
       "normal": null,
-      "foil": 0.34
+      "foil": 0.33
     },
     "UNL-186": {
       "normal": null,
-      "foil": 0.6
+      "foil": 0.59
     },
     "UNL-012": {
       "normal": 0.06,
@@ -4647,7 +4647,7 @@
     },
     "UNL-033": {
       "normal": 0.07,
-      "foil": 0.2
+      "foil": 0.21
     },
     "UNL-062": {
       "normal": 0.03,
@@ -4655,7 +4655,7 @@
     },
     "UNL-063": {
       "normal": 0.14,
-      "foil": 0.23
+      "foil": 0.22
     },
     "UNL-076": {
       "normal": 0.11,
@@ -4663,34 +4663,34 @@
     },
     "UNL-093": {
       "normal": 0.08,
-      "foil": 0.19
+      "foil": 0.18
     },
     "UNL-152": {
       "normal": 0.11,
-      "foil": 0.22
+      "foil": 0.21
     },
     "UNL-205": {
-      "normal": 0.12,
-      "foil": 0.32
+      "normal": 0.13,
+      "foil": 0.33
     },
     "UNL-095": {
-      "normal": 0.07,
-      "foil": 0.23
+      "normal": 0.06,
+      "foil": 0.24
     },
     "UNL-238": {
       "normal": null,
       "foil": 1966.83
     },
     "UNL-069": {
-      "normal": 0.11,
-      "foil": 0.31
+      "normal": 0.13,
+      "foil": 0.3
     },
     "UNL-164": {
-      "normal": 0.21,
+      "normal": 0.2,
       "foil": 0.54
     },
     "UNL-161": {
-      "normal": 0.11,
+      "normal": 0.12,
       "foil": 0.34
     },
     "UNL-097": {
@@ -4719,11 +4719,11 @@
     },
     "UNL-057": {
       "normal": null,
-      "foil": 0.61
+      "foil": 0.6
     },
     "UNL-083": {
       "normal": null,
-      "foil": 0.94
+      "foil": 0.99
     },
     "UNL-052": {
       "normal": null,
@@ -4735,19 +4735,19 @@
     },
     "UNL-150": {
       "normal": null,
-      "foil": 23.88
+      "foil": 24.98
     },
     "UNL-150a": {
       "normal": null,
-      "foil": 39.46
+      "foil": 39.29
     },
     "UNL-206": {
       "normal": 0.06,
-      "foil": 0.19
+      "foil": 0.2
     },
     "UNL-207": {
-      "normal": 0.09,
-      "foil": 0.23
+      "normal": 0.1,
+      "foil": 0.22
     },
     "UNL-017": {
       "normal": 0.09,
@@ -4755,7 +4755,7 @@
     },
     "UNL-032": {
       "normal": 0.05,
-      "foil": 0.16
+      "foil": 0.15
     },
     "UNL-044": {
       "normal": 0.12,
@@ -4774,20 +4774,20 @@
       "foil": 0.16
     },
     "UNL-071": {
-      "normal": 0.12,
+      "normal": 0.13,
       "foil": 0.23
     },
     "UNL-105": {
       "normal": 0.08,
-      "foil": 0.2
+      "foil": 0.19
     },
     "UNL-021": {
       "normal": null,
-      "foil": 0.22
+      "foil": 0.24
     },
     "UNL-023": {
       "normal": null,
-      "foil": 0.22
+      "foil": 0.23
     },
     "UNL-040": {
       "normal": 0.04,
@@ -4799,15 +4799,15 @@
     },
     "UNL-055": {
       "normal": null,
-      "foil": 0.16
+      "foil": 0.17
     },
     "UNL-055a": {
       "normal": null,
-      "foil": 1.3
+      "foil": 1.18
     },
     "UNL-081": {
       "normal": null,
-      "foil": 0.16
+      "foil": 0.17
     },
     "UNL-082": {
       "normal": null,
@@ -4818,27 +4818,27 @@
       "foil": 7.82
     },
     "UNL-099": {
-      "normal": 0.07,
-      "foil": 0.18
+      "normal": 0.06,
+      "foil": 0.17
     },
     "UNL-106": {
       "normal": 0.53,
-      "foil": 2.56
+      "foil": 2.6
     },
     "UNL-110": {
       "normal": null,
-      "foil": 0.11
+      "foil": 0.12
     },
     "UNL-112": {
       "normal": null,
-      "foil": 3.72
+      "foil": 3.87
     },
     "UNL-117": {
       "normal": null,
-      "foil": 1.34
+      "foil": 1.36
     },
     "UNL-125": {
-      "normal": 0.07,
+      "normal": 0.08,
       "foil": 0.2
     },
     "UNL-129": {
@@ -4846,12 +4846,12 @@
       "foil": 0.13
     },
     "UNL-132": {
-      "normal": 0.17,
+      "normal": 0.16,
       "foil": 0.54
     },
     "UNL-136": {
       "normal": 0.09,
-      "foil": 0.19
+      "foil": 0.18
     },
     "UNL-140": {
       "normal": null,
@@ -4863,14 +4863,14 @@
     },
     "UNL-151": {
       "normal": 0.03,
-      "foil": 0.12
+      "foil": 0.13
     },
     "UNL-153": {
       "normal": 0.11,
       "foil": 0.29
     },
     "UNL-158": {
-      "normal": 0.08,
+      "normal": 0.09,
       "foil": 0.29
     },
     "UNL-159": {
@@ -4882,24 +4882,24 @@
       "foil": 0.17
     },
     "UNL-218": {
-      "normal": 0.09,
-      "foil": 0.18
+      "normal": 0.11,
+      "foil": 0.19
     },
     "UNL-R01a": {
       "normal": null,
-      "foil": 3.0
+      "foil": 2.98
     },
     "UNL-R02a": {
       "normal": null,
-      "foil": 8.61
+      "foil": 8.66
     },
     "UNL-R03a": {
       "normal": null,
-      "foil": 3.43
+      "foil": 3.49
     },
     "UNL-R04a": {
       "normal": null,
-      "foil": 3.75
+      "foil": 3.84
     },
     "UNL-R05a": {
       "normal": null,
@@ -4907,7 +4907,7 @@
     },
     "UNL-R06a": {
       "normal": null,
-      "foil": 2.99
+      "foil": 2.98
     },
     "UNL-R04b": {
       "normal": null,
@@ -4915,19 +4915,19 @@
     },
     "UNL-R02b": {
       "normal": null,
-      "foil": 6.75
+      "foil": 6.81
     },
     "UNL-R05b": {
       "normal": null,
-      "foil": 9.25
+      "foil": 9.22
     },
     "UNL-R01b": {
       "normal": null,
-      "foil": 6.29
+      "foil": 6.25
     },
     "UNL-R03b": {
       "normal": null,
-      "foil": 5.46
+      "foil": 5.41
     },
     "UNL-R06b": {
       "normal": null,
@@ -4946,11 +4946,11 @@
       "foil": null
     },
     "UNL-T01": {
-      "normal": 0.15,
+      "normal": 0.14,
       "foil": null
     },
     "UNL-T03": {
-      "normal": 0.09,
+      "normal": 0.1,
       "foil": null
     },
     "UNL-R01": {
@@ -4970,7 +4970,7 @@
       "foil": null
     },
     "UNL-R03": {
-      "normal": 0.12,
+      "normal": 0.11,
       "foil": null
     },
     "UNL-R06": {
@@ -4982,11 +4982,11 @@
       "foil": null
     },
     "UNL-R06c": {
-      "normal": 9.19,
+      "normal": 8.51,
       "foil": null
     },
     "UNL-R05c": {
-      "normal": 4.61,
+      "normal": 4.05,
       "foil": null
     },
     "UNL-R04c": {
@@ -4998,7 +4998,7 @@
       "foil": null
     },
     "UNL-R02c": {
-      "normal": 7.57,
+      "normal": 6.9,
       "foil": null
     },
     "UNL-R01c": {
@@ -5007,7 +5007,7 @@
     },
     "VEN-SP3": {
       "normal": null,
-      "foil": 21.49
+      "foil": 20.96
     },
     "VEN-021a": {
       "normal": null,
@@ -5015,23 +5015,23 @@
     },
     "VEN-021": {
       "normal": null,
-      "foil": 0.7
+      "foil": 0.73
     },
     "VEN-038a": {
       "normal": null,
-      "foil": 5.26
+      "foil": 5.14
     },
     "VEN-038": {
       "normal": null,
-      "foil": 0.21
+      "foil": 0.22
     },
     "VEN-136": {
       "normal": null,
-      "foil": 0.3
+      "foil": 0.28
     },
     "VEN-136a": {
       "normal": null,
-      "foil": 1.06
+      "foil": 1.1
     },
     "VEN-047": {
       "normal": 0.04,
@@ -5051,7 +5051,7 @@
     },
     "VEN-067": {
       "normal": null,
-      "foil": 0.5
+      "foil": 0.49
     },
     "VEN-141": {
       "normal": null,
@@ -5059,7 +5059,7 @@
     },
     "VEN-190": {
       "normal": null,
-      "foil": 35.43
+      "foil": 35.16
     },
     "VEN-R02": {
       "normal": 0.09,
@@ -5075,11 +5075,11 @@
     },
     "VEN-091": {
       "normal": null,
-      "foil": 0.55
+      "foil": 0.61
     },
     "VEN-192": {
       "normal": null,
-      "foil": 104.08
+      "foil": 106.01
     },
     "VEN-145": {
       "normal": null,
@@ -5091,7 +5091,7 @@
     },
     "VEN-144": {
       "normal": null,
-      "foil": 0.41
+      "foil": 0.39
     },
     "VEN-107": {
       "normal": null,
@@ -5103,7 +5103,7 @@
     },
     "VEN-149": {
       "normal": null,
-      "foil": 0.12
+      "foil": 0.1
     },
     "VEN-142": {
       "normal": null,
@@ -5119,7 +5119,7 @@
     },
     "VEN-193": {
       "normal": null,
-      "foil": 57.56
+      "foil": 57.4
     },
     "VEN-147": {
       "normal": null,
@@ -5127,7 +5127,7 @@
     },
     "VEN-SP5": {
       "normal": null,
-      "foil": 9.27
+      "foil": 8.97
     },
     "VEN-026": {
       "normal": 0.03,
@@ -5139,7 +5139,7 @@
     },
     "VEN-181": {
       "normal": null,
-      "foil": 44.88
+      "foil": 44.41
     },
     "VEN-086": {
       "normal": null,
@@ -5155,39 +5155,39 @@
     },
     "VEN-197": {
       "normal": null,
-      "foil": 120.86
+      "foil": 121.12
     },
     "VEN-155": {
       "normal": null,
-      "foil": 0.12
+      "foil": 0.11
     },
     "VEN-158": {
-      "normal": 0.1,
-      "foil": 0.55
+      "normal": 0.12,
+      "foil": 0.59
     },
     "VEN-087": {
       "normal": null,
-      "foil": 0.1
+      "foil": 0.11
     },
     "VEN-062": {
       "normal": null,
-      "foil": 0.08
+      "foil": 0.09
     },
     "VEN-118": {
       "normal": 0.03,
-      "foil": 0.12
+      "foil": 0.11
     },
     "VEN-182": {
       "normal": null,
-      "foil": 93.56
+      "foil": 94.91
     },
     "VEN-109": {
       "normal": null,
-      "foil": 0.22
+      "foil": 0.19
     },
     "VEN-073": {
       "normal": 0.06,
-      "foil": 0.17
+      "foil": 0.14
     },
     "VEN-068": {
       "normal": null,
@@ -5199,7 +5199,7 @@
     },
     "VEN-088": {
       "normal": null,
-      "foil": 0.1
+      "foil": 0.11
     },
     "VEN-088a": {
       "normal": null,
@@ -5211,7 +5211,7 @@
     },
     "VEN-168": {
       "normal": null,
-      "foil": 59.66
+      "foil": 59.71
     },
     "VEN-119": {
       "normal": 0.03,
@@ -5219,23 +5219,23 @@
     },
     "VEN-135a": {
       "normal": null,
-      "foil": 2.77
+      "foil": 2.75
     },
     "VEN-135": {
       "normal": null,
-      "foil": 0.25
+      "foil": 0.28
     },
     "VEN-113": {
       "normal": null,
-      "foil": 0.81
+      "foil": 0.85
     },
     "VEN-180": {
       "normal": null,
-      "foil": 24.67
+      "foil": 24.65
     },
     "VEN-126": {
       "normal": 0.09,
-      "foil": 0.36
+      "foil": 0.35
     },
     "VEN-093": {
       "normal": 0.03,
@@ -5247,11 +5247,11 @@
     },
     "VEN-156": {
       "normal": null,
-      "foil": 6.76
+      "foil": 7.44
     },
     "VEN-SP6": {
       "normal": null,
-      "foil": 13.23
+      "foil": 13.27
     },
     "VEN-143": {
       "normal": null,
@@ -5259,19 +5259,19 @@
     },
     "VEN-191": {
       "normal": null,
-      "foil": 120.44
+      "foil": 120.14
     },
     "VEN-153": {
       "normal": null,
-      "foil": 0.08
+      "foil": 0.07
     },
     "VEN-196": {
       "normal": null,
-      "foil": 43.19
+      "foil": 43.08
     },
     "VEN-110a": {
       "normal": null,
-      "foil": 0.83
+      "foil": 0.82
     },
     "VEN-110": {
       "normal": null,
@@ -5279,39 +5279,39 @@
     },
     "VEN-069": {
       "normal": null,
-      "foil": 0.65
+      "foil": 0.64
     },
     "VEN-069a": {
       "normal": null,
-      "foil": 1.51
+      "foil": 1.48
     },
     "VEN-052": {
       "normal": 0.05,
       "foil": 0.29
     },
     "VEN-R03": {
-      "normal": 0.11,
+      "normal": 0.12,
       "foil": 6.28
     },
     "VEN-017": {
       "normal": null,
-      "foil": 0.17
+      "foil": 0.16
     },
     "VEN-028": {
       "normal": 0.03,
-      "foil": 0.21
+      "foil": 0.22
     },
     "VEN-046": {
       "normal": null,
-      "foil": 0.5
+      "foil": 0.45
     },
     "VEN-046a": {
       "normal": null,
-      "foil": 1.33
+      "foil": 1.32
     },
     "VEN-063": {
       "normal": null,
-      "foil": 0.11
+      "foil": 0.14
     },
     "VEN-063a": {
       "normal": null,
@@ -5323,11 +5323,11 @@
     },
     "VEN-006": {
       "normal": 0.05,
-      "foil": 0.13
+      "foil": 0.12
     },
     "VEN-115": {
       "normal": null,
-      "foil": 1.43
+      "foil": 1.34
     },
     "VEN-029": {
       "normal": 0.07,
@@ -5338,24 +5338,24 @@
       "foil": null
     },
     "VEN-058": {
-      "normal": 0.16,
+      "normal": 0.15,
       "foil": 0.33
     },
     "VEN-012": {
-      "normal": 0.1,
+      "normal": 0.11,
       "foil": 0.3
     },
     "VEN-161": {
-      "normal": 0.06,
+      "normal": 0.05,
       "foil": 0.19
     },
     "VEN-007": {
-      "normal": 0.09,
+      "normal": 0.08,
       "foil": 0.25
     },
     "VEN-054": {
       "normal": 0.03,
-      "foil": 0.25
+      "foil": 0.23
     },
     "VEN-018": {
       "normal": null,
@@ -5363,7 +5363,7 @@
     },
     "VEN-083": {
       "normal": 0.28,
-      "foil": 5.08
+      "foil": 5.09
     },
     "VEN-102": {
       "normal": 0.1,
@@ -5379,31 +5379,31 @@
     },
     "VEN-019": {
       "normal": null,
-      "foil": 0.14
+      "foil": 0.12
     },
     "VEN-019a": {
       "normal": null,
-      "foil": 0.8
+      "foil": 0.78
     },
     "VEN-179": {
       "normal": null,
-      "foil": 140.12
+      "foil": 140.08
     },
     "VEN-163": {
       "normal": 0.07,
-      "foil": 0.26
+      "foil": 0.27
     },
     "VEN-041": {
       "normal": null,
-      "foil": 0.16
+      "foil": 0.17
     },
     "VEN-139": {
       "normal": null,
-      "foil": 0.14
+      "foil": 0.13
     },
     "VEN-189": {
       "normal": null,
-      "foil": 301.68
+      "foil": 301.3
     },
     "VEN-129": {
       "normal": 0.04,
@@ -5411,7 +5411,7 @@
     },
     "VEN-164": {
       "normal": 0.06,
-      "foil": 0.33
+      "foil": 0.32
     },
     "VEN-SP4": {
       "normal": null,
@@ -5427,23 +5427,23 @@
     },
     "VEN-103": {
       "normal": 0.05,
-      "foil": 0.24
+      "foil": 0.23
     },
     "VEN-137": {
       "normal": null,
-      "foil": 5.01
+      "foil": 4.98
     },
     "VEN-138a": {
       "normal": null,
-      "foil": 0.99
+      "foil": 1.06
     },
     "VEN-138": {
       "normal": null,
-      "foil": 0.24
+      "foil": 0.22
     },
     "VEN-042a": {
       "normal": null,
-      "foil": 0.47
+      "foil": 0.43
     },
     "VEN-042": {
       "normal": null,
@@ -5451,23 +5451,23 @@
     },
     "VEN-140": {
       "normal": null,
-      "foil": 7.17
+      "foil": 7.56
     },
     "VEN-146": {
       "normal": null,
-      "foil": 0.44
+      "foil": 0.42
     },
     "VEN-060": {
       "normal": 0.07,
-      "foil": 0.15
+      "foil": 0.16
     },
     "VEN-SP2": {
       "normal": null,
-      "foil": 13.52
+      "foil": 13.25
     },
     "VEN-195": {
       "normal": null,
-      "foil": 68.76
+      "foil": 68.58
     },
     "VEN-151": {
       "normal": null,
@@ -5475,11 +5475,11 @@
     },
     "VEN-043": {
       "normal": null,
-      "foil": 0.22
+      "foil": 0.26
     },
     "VEN-066": {
       "normal": null,
-      "foil": 0.87
+      "foil": 0.98
     },
     "VEN-037": {
       "normal": 0.1,
@@ -5495,15 +5495,15 @@
     },
     "VEN-167": {
       "normal": null,
-      "foil": 42.43
+      "foil": 41.98
     },
     "VEN-176": {
       "normal": null,
-      "foil": 49.79
+      "foil": 49.65
     },
     "VEN-089": {
       "normal": null,
-      "foil": 0.1
+      "foil": 0.12
     },
     "VEN-106": {
       "normal": 0.05,
@@ -5511,35 +5511,35 @@
     },
     "VEN-023": {
       "normal": null,
-      "foil": 0.3
+      "foil": 0.29
     },
     "VEN-169": {
       "normal": null,
-      "foil": 35.28
+      "foil": 35.02
     },
     "VEN-023a": {
       "normal": null,
-      "foil": 1.25
+      "foil": 1.32
     },
     "VEN-112": {
       "normal": null,
-      "foil": 0.15
+      "foil": 0.14
     },
     "VEN-112a": {
       "normal": null,
-      "foil": 1.82
+      "foil": 1.88
     },
     "VEN-150": {
       "normal": null,
-      "foil": 0.51
+      "foil": 0.61
     },
     "VEN-024": {
       "normal": 0.06,
-      "foil": 0.22
+      "foil": 0.23
     },
     "VEN-187": {
       "normal": null,
-      "foil": 25.84
+      "foil": 25.91
     },
     "VEN-084": {
       "normal": null,
@@ -5555,7 +5555,7 @@
     },
     "VEN-044": {
       "normal": null,
-      "foil": 25.11
+      "foil": 24.86
     },
     "VEN-130": {
       "normal": null,
@@ -5571,22 +5571,22 @@
     },
     "VEN-003": {
       "normal": 0.06,
-      "foil": 0.24
+      "foil": 0.23
     },
     "VEN-070": {
-      "normal": 0.03,
-      "foil": 0.16
+      "normal": 0.02,
+      "foil": 0.15
     },
     "VEN-090": {
       "normal": null,
-      "foil": 0.36
+      "foil": 0.34
     },
     "VEN-056": {
       "normal": 0.05,
       "foil": 0.26
     },
     "VEN-010": {
-      "normal": 0.06,
+      "normal": 0.04,
       "foil": 0.19
     },
     "VEN-057": {
@@ -5595,19 +5595,19 @@
     },
     "VEN-039": {
       "normal": null,
-      "foil": 0.14
+      "foil": 0.15
     },
     "VEN-040": {
       "normal": null,
-      "foil": 0.4
+      "foil": 0.43
     },
     "VEN-015": {
       "normal": null,
-      "foil": 0.22
+      "foil": 0.21
     },
     "VEN-085": {
       "normal": null,
-      "foil": 0.27
+      "foil": 0.28
     },
     "VEN-131": {
       "normal": null,
@@ -5615,11 +5615,11 @@
     },
     "VEN-194": {
       "normal": null,
-      "foil": 142.16
+      "foil": 141.42
     },
     "VEN-183": {
       "normal": null,
-      "foil": 41.28
+      "foil": 41.34
     },
     "VEN-117": {
       "normal": 0.05,
@@ -5635,7 +5635,7 @@
     },
     "VEN-172": {
       "normal": null,
-      "foil": 37.64
+      "foil": 37.48
     },
     "VEN-049": {
       "normal": 0.05,
@@ -5655,7 +5655,7 @@
     },
     "VEN-132": {
       "normal": null,
-      "foil": 0.13
+      "foil": 0.14
     },
     "VEN-108": {
       "normal": null,
@@ -5687,7 +5687,7 @@
     },
     "VEN-045": {
       "normal": null,
-      "foil": 1.35
+      "foil": 1.38
     },
     "VEN-125": {
       "normal": 0.07,
@@ -5695,15 +5695,15 @@
     },
     "VEN-174": {
       "normal": null,
-      "foil": 110.14
+      "foil": 113.16
     },
     "VEN-051": {
       "normal": 0.06,
-      "foil": 0.2
+      "foil": 0.19
     },
     "VEN-SP1": {
       "normal": null,
-      "foil": 59.1
+      "foil": 58.58
     },
     "VEN-134": {
       "normal": null,
@@ -5711,15 +5711,15 @@
     },
     "VEN-185": {
       "normal": null,
-      "foil": 142.13
+      "foil": 142.83
     },
     "VEN-113a": {
       "normal": null,
-      "foil": 2.0
+      "foil": 1.97
     },
     "VEN-114": {
       "normal": null,
-      "foil": 10.66
+      "foil": 9.92
     },
     "VEN-159": {
       "normal": 0.07,
@@ -5731,7 +5731,7 @@
     },
     "VEN-184": {
       "normal": null,
-      "foil": 59.68
+      "foil": 59.52
     },
     "VEN-120": {
       "normal": 0.04,
@@ -5743,31 +5743,31 @@
     },
     "VEN-188": {
       "normal": null,
-      "foil": 30.93
+      "foil": 30.69
     },
     "VEN-111": {
       "normal": null,
-      "foil": 0.08
+      "foil": 0.07
     },
     "VEN-186": {
       "normal": null,
-      "foil": 73.66
+      "foil": 73.3
     },
     "VEN-160": {
-      "normal": 0.08,
+      "normal": 0.09,
       "foil": 0.21
     },
     "VEN-178": {
       "normal": null,
-      "foil": 34.02
+      "foil": 33.64
     },
     "VEN-128": {
       "normal": 0.1,
-      "foil": 0.32
+      "foil": 0.31
     },
     "VEN-081": {
       "normal": 0.11,
-      "foil": 0.31
+      "foil": 0.3
     },
     "VEN-053": {
       "normal": 0.03,
@@ -5778,7 +5778,7 @@
       "foil": 0.23
     },
     "VEN-011": {
-      "normal": 0.08,
+      "normal": 0.09,
       "foil": 0.22
     },
     "VEN-075": {
@@ -5787,7 +5787,7 @@
     },
     "VEN-064": {
       "normal": null,
-      "foil": 0.19
+      "foil": 0.21
     },
     "VEN-082": {
       "normal": 0.06,
@@ -5799,7 +5799,7 @@
     },
     "VEN-154": {
       "normal": null,
-      "foil": 0.55
+      "foil": 0.56
     },
     "VEN-092a": {
       "normal": null,
@@ -5807,15 +5807,15 @@
     },
     "VEN-092": {
       "normal": null,
-      "foil": 0.25
+      "foil": 0.27
     },
     "VEN-177": {
       "normal": null,
-      "foil": 35.38
+      "foil": 35.06
     },
     "VEN-076": {
       "normal": 0.02,
-      "foil": 0.23
+      "foil": 0.22
     },
     "VEN-034": {
       "normal": 0.07,
@@ -5823,11 +5823,11 @@
     },
     "VEN-171": {
       "normal": null,
-      "foil": 46.6
+      "foil": 45.83
     },
     "VEN-008": {
       "normal": 0.02,
-      "foil": 0.21
+      "foil": 0.19
     },
     "VEN-035": {
       "normal": 0.08,
@@ -5843,7 +5843,7 @@
     },
     "VEN-148": {
       "normal": null,
-      "foil": 0.29
+      "foil": 0.28
     },
     "VEN-014": {
       "normal": 0.04,
@@ -5851,7 +5851,7 @@
     },
     "VEN-165": {
       "normal": 0.05,
-      "foil": 0.26
+      "foil": 0.23
     },
     "VEN-096": {
       "normal": 0.07,
@@ -5867,15 +5867,15 @@
     },
     "VEN-122": {
       "normal": 0.1,
-      "foil": 0.4
+      "foil": 0.39
     },
     "VEN-123": {
-      "normal": 0.06,
+      "normal": 0.05,
       "foil": 0.16
     },
     "VEN-097": {
-      "normal": 0.15,
-      "foil": 0.3
+      "normal": 0.14,
+      "foil": 0.31
     },
     "VEN-098": {
       "normal": 0.03,
@@ -5883,7 +5883,7 @@
     },
     "VEN-173": {
       "normal": null,
-      "foil": 30.18
+      "foil": 30.12
     },
     "VEN-065": {
       "normal": null,
@@ -5891,14 +5891,14 @@
     },
     "VEN-104": {
       "normal": 0.14,
-      "foil": 0.47
+      "foil": 0.46
     },
     "VEN-166": {
       "normal": 0.06,
       "foil": 0.26
     },
     "VEN-099": {
-      "normal": 0.09,
+      "normal": 0.1,
       "foil": 0.26
     },
     "VEN-020": {
@@ -5910,12 +5910,12 @@
       "foil": 0.26
     },
     "VEN-100": {
-      "normal": 0.09,
+      "normal": 0.1,
       "foil": 0.3
     },
     "VEN-190s": {
       "normal": null,
-      "foil": 281.92
+      "foil": 289.77
     },
     "VEN-196s": {
       "normal": null,
@@ -5923,11 +5923,11 @@
     },
     "VEN-193s": {
       "normal": null,
-      "foil": 394.43
+      "foil": 380.63
     },
     "VEN-194s": {
       "normal": null,
-      "foil": 1102.53
+      "foil": 1124.85
     },
     "VEN-192s": {
       "normal": null,
@@ -5935,11 +5935,11 @@
     },
     "VEN-R04a": {
       "normal": null,
-      "foil": 4.8
+      "foil": 4.83
     },
     "VEN-R02a": {
       "normal": null,
-      "foil": 4.53
+      "foil": 4.04
     },
     "VEN-R05a": {
       "normal": null,
@@ -5947,15 +5947,15 @@
     },
     "VEN-R01a": {
       "normal": null,
-      "foil": 5.74
+      "foil": 5.82
     },
     "VEN-R03a": {
       "normal": null,
-      "foil": 3.28
+      "foil": 3.22
     },
     "VEN-R06a": {
       "normal": null,
-      "foil": 4.13
+      "foil": 4.06
     },
     "VEN-191s": {
       "normal": null,
@@ -5975,15 +5975,15 @@
     },
     "VEN-R04b": {
       "normal": null,
-      "foil": 1.34
+      "foil": 1.32
     },
     "VEN-R02b": {
       "normal": null,
-      "foil": 6.61
+      "foil": 6.58
     },
     "VEN-R05b": {
       "normal": null,
-      "foil": 14.86
+      "foil": 14.83
     },
     "VEN-R01b": {
       "normal": null,
@@ -5995,7 +5995,7 @@
     },
     "VEN-R06b": {
       "normal": null,
-      "foil": 4.31
+      "foil": 4.2
     },
     "VEN-T05": {
       "normal": null,
@@ -6015,7 +6015,7 @@
     },
     "PROMO-662881": {
       "normal": null,
-      "foil": 16.63
+      "foil": 16.46
     },
     "PROMO-662882": {
       "normal": null,
@@ -6023,7 +6023,7 @@
     },
     "PROMO-662884": {
       "normal": null,
-      "foil": 9.63
+      "foil": 9.67
     },
     "PROMO-662885": {
       "normal": null,
@@ -6035,11 +6035,11 @@
     },
     "PROMO-662887": {
       "normal": null,
-      "foil": 20.24
+      "foil": 18.33
     },
     "PROMO-662888": {
       "normal": null,
-      "foil": 15.24
+      "foil": 15.12
     },
     "PROMO-662889": {
       "normal": null,
@@ -6063,7 +6063,7 @@
     },
     "PROMO-662895": {
       "normal": null,
-      "foil": 18.85
+      "foil": 18.24
     },
     "PROMO-662896": {
       "normal": null,
@@ -6079,7 +6079,7 @@
     },
     "PROMO-662906": {
       "normal": null,
-      "foil": 1.21
+      "foil": 1.24
     },
     "PROMO-662907": {
       "normal": null,
@@ -6131,7 +6131,7 @@
     },
     "PROMO-662919": {
       "normal": null,
-      "foil": 0.27
+      "foil": 0.29
     },
     "PROMO-662920": {
       "normal": null,
@@ -6139,7 +6139,7 @@
     },
     "PROMO-662921": {
       "normal": null,
-      "foil": 4.21
+      "foil": 4.27
     },
     "PROMO-662922": {
       "normal": null,
@@ -6147,7 +6147,7 @@
     },
     "PROMO-662923": {
       "normal": null,
-      "foil": 1.54
+      "foil": 1.56
     },
     "PROMO-668440": {
       "normal": null,
@@ -6159,7 +6159,7 @@
     },
     "PROMO-668450": {
       "normal": null,
-      "foil": 6.41
+      "foil": 6.39
     },
     "PROMO-669251": {
       "normal": null,
@@ -6195,11 +6195,11 @@
     },
     "PROMO-680266": {
       "normal": null,
-      "foil": 4.72
+      "foil": 4.67
     },
     "PROMO-680270": {
       "normal": null,
-      "foil": 1.31
+      "foil": 1.32
     },
     "PROMO-680282": {
       "normal": null,
@@ -6251,11 +6251,11 @@
     },
     "PROMO-680354": {
       "normal": null,
-      "foil": 0.28
+      "foil": 0.27
     },
     "PROMO-680360": {
       "normal": null,
-      "foil": 6.79
+      "foil": 6.65
     },
     "PROMO-680367": {
       "normal": null,
@@ -6267,7 +6267,7 @@
     },
     "PROMO-680380": {
       "normal": null,
-      "foil": 0.32
+      "foil": 0.31
     },
     "PROMO-680406": {
       "normal": null,
@@ -6275,11 +6275,11 @@
     },
     "PROMO-680411": {
       "normal": null,
-      "foil": 0.26
+      "foil": 0.25
     },
     "PROMO-680416": {
       "normal": null,
-      "foil": 8.63
+      "foil": 8.62
     },
     "PROMO-680423": {
       "normal": null,
@@ -6299,7 +6299,7 @@
     },
     "PROMO-680441": {
       "normal": null,
-      "foil": 2.95
+      "foil": 2.92
     },
     "PROMO-680443": {
       "normal": null,
@@ -6327,7 +6327,7 @@
     },
     "PROMO-685264": {
       "normal": null,
-      "foil": 1.1
+      "foil": 1.11
     },
     "PROMO-685265": {
       "normal": null,
@@ -6421,10 +6421,6 @@
       "normal": 1348.75,
       "foil": null
     },
-    "PROMO-689190": {
-      "normal": 5.0,
-      "foil": null
-    },
     "PROMO-689191": {
       "normal": 1049.75,
       "foil": null
@@ -6447,7 +6443,7 @@
     },
     "PROMO-693156": {
       "normal": null,
-      "foil": 33.11
+      "foil": 32.76
     },
     "PROMO-694605": {
       "normal": null,
@@ -6463,7 +6459,7 @@
     },
     "PROMO-694608": {
       "normal": null,
-      "foil": 0.35
+      "foil": 0.37
     },
     "PROMO-694609": {
       "normal": null,
@@ -6479,7 +6475,7 @@
     },
     "PROMO-694612": {
       "normal": null,
-      "foil": 0.41
+      "foil": 0.42
     },
     "PROMO-694613": {
       "normal": null,
@@ -6487,15 +6483,15 @@
     },
     "PROMO-694614": {
       "normal": null,
-      "foil": 0.41
+      "foil": 0.43
     },
     "PROMO-694615": {
       "normal": null,
-      "foil": 0.51
+      "foil": 0.5
     },
     "PROMO-694616": {
       "normal": null,
-      "foil": 0.23
+      "foil": 0.24
     },
     "PROMO-694617": {
       "normal": null,
@@ -6503,7 +6499,7 @@
     },
     "PROMO-694618": {
       "normal": null,
-      "foil": 0.24
+      "foil": 0.26
     },
     "PROMO-694619": {
       "normal": null,
@@ -6515,7 +6511,7 @@
     },
     "PROMO-694621": {
       "normal": null,
-      "foil": 0.52
+      "foil": 0.51
     },
     "PROMO-694622": {
       "normal": null,
@@ -6547,11 +6543,11 @@
     },
     "PROMO-696822": {
       "normal": null,
-      "foil": 0.66
+      "foil": 0.62
     },
     "PROMO-696823": {
       "normal": null,
-      "foil": 47.11
+      "foil": 45.89
     },
     "PROMO-696824": {
       "normal": null,
@@ -6563,7 +6559,7 @@
     },
     "PROMO-704486": {
       "normal": null,
-      "foil": 13.84
+      "foil": 13.6
     },
     "PROMO-705529": {
       "normal": null,
@@ -6579,23 +6575,23 @@
     },
     "PROMO-708201": {
       "normal": null,
-      "foil": 0.92
+      "foil": 0.88
     },
     "PROMO-709727": {
       "normal": null,
-      "foil": 0.22
+      "foil": 0.24
     },
     "PROMO-709728": {
       "normal": null,
-      "foil": 0.16
+      "foil": 0.17
     },
     "PROMO-709729": {
       "normal": null,
-      "foil": 0.26
+      "foil": 0.27
     },
     "PROMO-709730": {
       "normal": null,
-      "foil": 0.17
+      "foil": 0.18
     },
     "PROMO-709731": {
       "normal": null,
@@ -6615,11 +6611,11 @@
     },
     "PROMO-709735": {
       "normal": null,
-      "foil": 1.32
+      "foil": 1.39
     },
     "PROMO-709736": {
       "normal": null,
-      "foil": 0.16
+      "foil": 0.17
     },
     "PROMO-709737": {
       "normal": null,
@@ -6635,7 +6631,7 @@
     },
     "PROMO-709740": {
       "normal": null,
-      "foil": 0.53
+      "foil": 0.5
     },
     "PROMO-709741": {
       "normal": null,
@@ -6643,11 +6639,11 @@
     },
     "PROMO-709742": {
       "normal": null,
-      "foil": 0.15
+      "foil": 0.19
     },
     "PROMO-709743": {
       "normal": null,
-      "foil": 0.15
+      "foil": 0.16
     },
     "PROMO-709744": {
       "normal": null,
@@ -6659,7 +6655,7 @@
     },
     "PROMO-713479": {
       "normal": null,
-      "foil": 0.99
+      "foil": 0.94
     },
     "PROMO-713480": {
       "normal": null,
@@ -6675,7 +6671,7 @@
     },
     "PROMO-713483": {
       "normal": null,
-      "foil": 1.66
+      "foil": 1.71
     },
     "PROMO-713484": {
       "normal": null,
@@ -6687,7 +6683,7 @@
     },
     "PROMO-726159": {
       "normal": null,
-      "foil": 0.64
+      "foil": 0.63
     },
     "PROMO-726160": {
       "normal": null,
@@ -6695,7 +6691,7 @@
     },
     "PROMO-726161": {
       "normal": null,
-      "foil": 0.56
+      "foil": 0.53
     },
     "PROMO-726162": {
       "normal": null,
@@ -6703,7 +6699,7 @@
     },
     "PROMO-726163": {
       "normal": null,
-      "foil": 0.39
+      "foil": 0.38
     },
     "PROMO-726164": {
       "normal": null,
@@ -6711,11 +6707,11 @@
     },
     "PROMO-726165": {
       "normal": null,
-      "foil": 0.43
+      "foil": 0.44
     },
     "PROMO-726166": {
       "normal": null,
-      "foil": 1.33
+      "foil": 1.29
     },
     "PROMO-726167": {
       "normal": null,
@@ -6739,15 +6735,15 @@
     },
     "PROMO-726183": {
       "normal": null,
-      "foil": 0.63
+      "foil": 0.61
     },
     "PROMO-726184": {
       "normal": null,
-      "foil": 0.63
+      "foil": 0.64
     },
     "PROMO-726186": {
       "normal": null,
-      "foil": 0.76
+      "foil": 0.75
     },
     "PROMO-726187": {
       "normal": null,
@@ -6759,11 +6755,11 @@
     },
     "PROMO-726189": {
       "normal": null,
-      "foil": 4.5
+      "foil": 4.49
     },
     "PROMO-726190": {
       "normal": null,
-      "foil": 2.68
+      "foil": 2.71
     },
     "PROMO-726191": {
       "normal": null,
@@ -6771,11 +6767,11 @@
     },
     "PROMO-726192": {
       "normal": null,
-      "foil": 0.59
+      "foil": 0.61
     },
     "PROMO-726193": {
       "normal": null,
-      "foil": 0.36
+      "foil": 0.35
     },
     "PROMO-726194": {
       "normal": null,
@@ -6794,7 +6790,7 @@
       "foil": 66.4
     },
     "PROMO-659766": {
-      "normal": 3.19,
+      "normal": 3.15,
       "foil": null
     },
     "PROMO-678049": {
@@ -6835,7 +6831,7 @@
     },
     "PROMO-726827": {
       "normal": null,
-      "foil": 112.14
+      "foil": 111.42
     },
     "PROMO-735152": {
       "normal": null,
@@ -6843,11 +6839,11 @@
     },
     "PROMO-737234": {
       "normal": null,
-      "foil": 17.0
+      "foil": 17.38
     },
     "PROMO-738931": {
       "normal": null,
-      "foil": 19.65
+      "foil": 18.8
     },
     "PROMO-668439": {
       "normal": null,
@@ -8609,6 +8605,13 @@
       "set": "OPP",
       "code": "RAD-038",
       "number": 38
+    },
+    {
+      "id": "PROMO-739922",
+      "name": "Graves, Blasting Through",
+      "set": "OPP",
+      "code": "RAD-085",
+      "number": 85
     },
     {
       "id": "PROMO-659765",
